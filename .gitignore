@@ -1,0 +1,8 @@
+.godot/
+*.blend1
+blender/out/
+blender/__pycache__/
+shots/
+bin/
+obj/
+*.log

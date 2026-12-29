@@ -1,0 +1,975 @@
+{
+"lamps": [
+{
+"name": "vestibule",
+"pos": [
+0,
+2.5,
+-0.77
+],
+"lm": 170,
+"k": 2700,
+"size": 0.08,
+"range": 5,
+"shadow": true,
+"floor": 0,
+"spec": 0.15
+},
+{
+"name": "hall",
+"pos": [
+0.6,
+2.42,
+-3.0
+],
+"lm": 185,
+"k": 2700,
+"size": 0.1,
+"range": 7,
+"shadow": true,
+"floor": 0,
+"spec": 0.15
+},
+{
+"name": "stairwell",
+"pos": [
+0,
+4.98,
+-6.2
+],
+"lm": 420,
+"k": 2700,
+"size": 0.12,
+"range": 9,
+"shadow": true,
+"floor": 0,
+"spec": 0.15
+},
+{
+"name": "living_front",
+"pos": [
+-4.21,
+2.4,
+-3.0
+],
+"lm": 420,
+"k": 2700,
+"size": 0.14,
+"range": 8,
+"shadow": true,
+"floor": 0,
+"spec": 0
+},
+{
+"name": "living_fire",
+"pos": [
+-4.21,
+0.45,
+-8.3
+],
+"lm": 300,
+"k": 2150,
+"size": 0.25,
+"range": 7,
+"shadow": true,
+"floor": 0,
+"baked": "living",
+"spec": 0
+},
+{
+"name": "living_hearth",
+"pos": [
+-4.21,
+0.4,
+-8.3
+],
+"lm": 45,
+"k": 2150,
+"size": 0,
+"range": 2.2,
+"shadow": false,
+"floor": 0,
+"flicker": true
+},
+{
+"name": "tree_low",
+"pos": [
+-5.05,
+0.95,
+-6.55
+],
+"lm": 70,
+"k": 2300,
+"size": 0,
+"range": 4,
+"shadow": false,
+"floor": 0,
+"spec": 0.15
+},
+{
+"name": "tree_high",
+"pos": [
+-5.05,
+1.7,
+-6.55
+],
+"lm": 50,
+"k": 2300,
+"size": 0,
+"range": 4,
+"shadow": false,
+"floor": 0,
+"spec": 0.15
+},
+{
+"name": "den",
+"pos": [
+-8.4,
+2.4,
+-3.6
+],
+"lm": 620,
+"k": 2700,
+"size": 0.1,
+"range": 7,
+"shadow": true,
+"floor": 0,
+"spec": 0
+},
+{
+"name": "dining",
+"pos": [
+4.14,
+1.98,
+-3.75
+],
+"lm": 600,
+"k": 2500,
+"size": 0.1,
+"range": 7,
+"shadow": true,
+"floor": 0,
+"spec": 0
+},
+{
+"name": "sunroom",
+"pos": [
+8.4,
+2.4,
+-4.4
+],
+"lm": 420,
+"k": 2700,
+"size": 0.1,
+"range": 7,
+"shadow": true,
+"floor": 0,
+"spec": 0
+},
+{
+"name": "breakfast",
+"pos": [
+4.72,
+1.98,
+-8.85
+],
+"lm": 430,
+"k": 2800,
+"size": 0.2,
+"range": 7,
+"shadow": true,
+"floor": 0,
+"spec": 0
+},
+{
+"name": "kitchen_1",
+"pos": [
+7.2,
+2.4,
+-14.2
+],
+"lm": 560,
+"k": 2900,
+"size": 0.1,
+"range": 7,
+"shadow": true,
+"floor": 0,
+"spec": 0.15
+},
+{
+"name": "kitchen_2",
+"pos": [
+8.1,
+2.4,
+-8.9
+],
+"lm": 560,
+"k": 2900,
+"size": 0.04,
+"range": 5,
+"shadow": true,
+"floor": 0,
+"spec": 0.15
+},
+{
+"name": "powder",
+"pos": [
+0,
+2.2,
+-9.33
+],
+"lm": 75,
+"k": 2900,
+"size": 0.06,
+"range": 4,
+"shadow": true,
+"floor": 0,
+"spec": 0
+},
+{
+"name": "uphall_left",
+"pos": [
+-5.2,
+5.55,
+-3.5
+],
+"lm": 360,
+"k": 2600,
+"size": 0.08,
+"range": 6,
+"shadow": true,
+"floor": 1,
+"spec": 0
+},
+{
+"name": "uphall_right",
+"pos": [
+4.6,
+5.55,
+-3.5
+],
+"lm": 360,
+"k": 2600,
+"size": 0.08,
+"range": 6,
+"shadow": true,
+"floor": 1,
+"spec": 0
+},
+{
+"name": "backhall",
+"pos": [
+3.3,
+5.55,
+-9.6
+],
+"lm": 300,
+"k": 2700,
+"size": 0.08,
+"range": 6,
+"shadow": true,
+"floor": 1,
+"spec": 0
+},
+{
+"name": "brother",
+"pos": [
+-4.1,
+5.52,
+-1.5
+],
+"lm": 420,
+"k": 2700,
+"size": 0.1,
+"range": 6,
+"shadow": true,
+"floor": 1,
+"spec": 0.15
+},
+{
+"name": "brotherwing",
+"pos": [
+-8.4,
+5.52,
+-2.8
+],
+"lm": 380,
+"k": 2700,
+"size": 0.1,
+"range": 6,
+"shadow": true,
+"floor": 1,
+"spec": 0.15
+},
+{
+"name": "bath",
+"pos": [
+0.3,
+5.52,
+-1.6
+],
+"lm": 420,
+"k": 2700,
+"size": 0.1,
+"range": 6,
+"shadow": true,
+"floor": 1,
+"spec": 0.15
+},
+{
+"name": "boys",
+"pos": [
+4.1,
+5.52,
+-1.5
+],
+"lm": 420,
+"k": 2700,
+"size": 0.1,
+"range": 6,
+"shadow": true,
+"floor": 1,
+"spec": 0.15
+},
+{
+"name": "parents",
+"pos": [
+8.4,
+5.52,
+-3.1
+],
+"lm": 460,
+"k": 2700,
+"size": 0.1,
+"range": 6,
+"shadow": true,
+"floor": 1,
+"spec": 0.15
+},
+{
+"name": "parentsbath",
+"pos": [
+8.4,
+5.52,
+-6.6
+],
+"lm": 420,
+"k": 2700,
+"size": 0.1,
+"range": 6,
+"shadow": true,
+"floor": 1,
+"spec": 0.15
+},
+{
+"name": "girlsright",
+"pos": [
+5.16,
+5.52,
+-6.4
+],
+"lm": 380,
+"k": 2700,
+"size": 0.1,
+"range": 6,
+"shadow": true,
+"floor": 1,
+"spec": 0.15
+},
+{
+"name": "girlsleft",
+"pos": [
+-4.1,
+5.52,
+-6.9
+],
+"lm": 440,
+"k": 2700,
+"size": 0.1,
+"range": 6,
+"shadow": true,
+"floor": 1,
+"spec": 0.15
+},
+{
+"name": "attic",
+"pos": [
+0,
+8.1,
+-4.4
+],
+"lm": 620,
+"k": 2600,
+"size": 0.1,
+"range": 9,
+"shadow": true,
+"floor": 2,
+"spec": 0.15
+},
+{
+"name": "basement_1",
+"pos": [
+3.6,
+-0.86,
+-8.9
+],
+"lm": 310,
+"k": 2500,
+"size": 0.012,
+"range": 7,
+"shadow": true,
+"floor": -1,
+"spec": 0.15
+},
+{
+"name": "basement_2",
+"pos": [
+8.9,
+-0.86,
+-4.4
+],
+"lm": 310,
+"k": 2500,
+"size": 0.012,
+"range": 8,
+"shadow": true,
+"floor": -1,
+"spec": 0.15
+},
+{
+"name": "basement_3",
+"pos": [
+7.6,
+-0.86,
+-13.2
+],
+"lm": 221,
+"k": 2500,
+"size": 0.012,
+"range": 7,
+"shadow": true,
+"floor": -1,
+"spec": 0.15
+},
+{
+"name": "furnace",
+"pos": [
+4.75,
+-1.72,
+-6.35
+],
+"lm": 300,
+"k": 1650,
+"size": 0.06,
+"range": 7,
+"shadow": true,
+"floor": -1,
+"flicker": true
+},
+{
+"name": "hood",
+"pos": [
+0,
+2.45,
+0.55
+],
+"lm": 300,
+"k": 2900,
+"size": 0.14,
+"range": 9,
+"shadow": true,
+"floor": 9,
+"spec": 0.15
+},
+{
+"name": "street",
+"pos": [
+-10.2,
+3.1,
+13.6
+],
+"lm": 2600,
+"k": 6200,
+"size": 0.15,
+"range": 22,
+"shadow": true,
+"floor": 9,
+"spec": 0.15
+},
+{
+"name": "treehouse",
+"pos": [
+-3.6,
+4.1,
+-31.1
+],
+"lm": 260,
+"k": 2300,
+"size": 0.05,
+"range": 9,
+"shadow": true,
+"floor": 9,
+"spec": 0.15
+},
+{
+"name": "garage_red",
+"pos": [
+-12.7,
+1.35,
+-17.3
+],
+"lm": 40,
+"k": 1500,
+"size": 0,
+"range": 4,
+"shadow": false,
+"floor": 9,
+"spec": 0.15
+},
+{
+"name": "garage",
+"pos": [
+-14.35,
+1.35,
+-20.9
+],
+"lm": 520,
+"k": 2900,
+"size": 0.05,
+"range": 8,
+"shadow": true,
+"floor": 9,
+"spec": 0.15
+},
+{
+"name": "kitchen_porch",
+"pos": [
+5.9,
+2.3,
+-15.9
+],
+"lm": 160,
+"k": 2700,
+"size": 0.05,
+"range": 7,
+"shadow": false,
+"floor": 9,
+"spec": 0.15
+},
+{
+"name": "sconce-4.33",
+"pos": [
+1.52,
+1.78,
+-4.33
+],
+"lm": 42,
+"k": 2450,
+"size": 0.05,
+"range": 5,
+"shadow": true,
+"floor": 0,
+"spec": 0.15
+},
+{
+"name": "sconce-5.57",
+"pos": [
+1.52,
+1.78,
+-5.57
+],
+"lm": 42,
+"k": 2450,
+"size": 0.05,
+"range": 5,
+"shadow": false,
+"floor": 0,
+"spec": 0.15
+},
+{
+"name": "living_lamp_red_0",
+"pos": [
+-4.72,
+1.15,
+-4.31
+],
+"lm": 230,
+"k": 2600,
+"size": 0.1,
+"range": 4,
+"shadow": true,
+"floor": 0,
+"spec": 0,
+"prop": true
+},
+{
+"name": "living_lamp_red_1",
+"pos": [
+-3.18,
+1.15,
+-4.31
+],
+"lm": 230,
+"k": 2600,
+"size": 0.1,
+"range": 4,
+"shadow": true,
+"floor": 0,
+"spec": 0,
+"prop": true
+},
+{
+"name": "living_lamp_red_2",
+"pos": [
+-6.14,
+0.94,
+-4.35
+],
+"lm": 230,
+"k": 2600,
+"size": 0.1,
+"range": 4,
+"shadow": true,
+"floor": 0,
+"spec": 0,
+"prop": true
+},
+{
+"name": "living_lamp_gold_red_3",
+"pos": [
+-3.3,
+1.15,
+-0.62
+],
+"lm": 170,
+"k": 2350,
+"size": 0.1,
+"range": 4,
+"shadow": true,
+"floor": 0,
+"spec": 0,
+"prop": true
+},
+{
+"name": "living_floor_lamp_4",
+"pos": [
+-2.22,
+1.36,
+-8.22
+],
+"lm": 420,
+"k": 2650,
+"size": 0.1,
+"range": 5.5,
+"shadow": true,
+"floor": 0,
+"spec": 0,
+"prop": true
+},
+{
+"name": "den_lamp_green_5",
+"pos": [
+-9.76,
+0.94,
+-5.35
+],
+"lm": 230,
+"k": 2600,
+"size": 0.1,
+"range": 4,
+"shadow": true,
+"floor": 0,
+"spec": 0,
+"prop": true
+},
+{
+"name": "den_banker_lamp_6",
+"pos": [
+-8.75,
+1.08,
+-1.42
+],
+"lm": 170,
+"k": 2700,
+"size": 0.1,
+"range": 3,
+"shadow": true,
+"floor": 0,
+"spec": 0,
+"prop": true
+},
+{
+"name": "dining_centerpiece_7",
+"pos": [
+4.14,
+1.0,
+-3.6
+],
+"lm": 35,
+"k": 1900,
+"size": 0.1,
+"range": 2,
+"shadow": false,
+"floor": 0,
+"spec": 0,
+"prop": true
+},
+{
+"name": "dining_china_cabinet_8",
+"pos": [
+4.18,
+1.6,
+-5.672
+],
+"lm": 14,
+"k": 6500,
+"size": 0.1,
+"range": 2.6,
+"shadow": false,
+"floor": 0,
+"spec": 0,
+"prop": true,
+"color": "5FC9C0"
+},
+{
+"name": "dining_lamp_red_9",
+"pos": [
+6.16,
+1.34,
+-5.32
+],
+"lm": 230,
+"k": 2600,
+"size": 0.1,
+"range": 4,
+"shadow": true,
+"floor": 0,
+"spec": 0,
+"prop": true
+},
+{
+"name": "dining_lamp_red_10",
+"pos": [
+6.16,
+1.34,
+-4.04
+],
+"lm": 230,
+"k": 2600,
+"size": 0.1,
+"range": 4,
+"shadow": true,
+"floor": 0,
+"spec": 0,
+"prop": true
+},
+{
+"name": "sunroom_lamp_brass_11",
+"pos": [
+9.72,
+0.94,
+-1.55
+],
+"lm": 190,
+"k": 2500,
+"size": 0.1,
+"range": 4,
+"shadow": true,
+"floor": 0,
+"spec": 0,
+"prop": true
+},
+{
+"name": "uphall_lamp_red_12",
+"pos": [
+5.15,
+4.21,
+-3.88
+],
+"lm": 230,
+"k": 2600,
+"size": 0.1,
+"range": 4,
+"shadow": true,
+"floor": 1,
+"spec": 0,
+"prop": true
+},
+{
+"name": "uphall_sconce_green_13",
+"pos": [
+-1.9,
+4.95,
+-3.14
+],
+"lm": 70,
+"k": 2500,
+"size": 0.1,
+"range": 3.5,
+"shadow": false,
+"floor": 1,
+"spec": 0,
+"prop": true
+},
+{
+"name": "uphall_sconce_green_14",
+"pos": [
+2.05,
+4.95,
+-3.14
+],
+"lm": 70,
+"k": 2500,
+"size": 0.1,
+"range": 3.5,
+"shadow": false,
+"floor": 1,
+"spec": 0,
+"prop": true
+},
+{
+"name": "uphall_sconce_green_15",
+"pos": [
+4.6,
+4.95,
+-3.14
+],
+"lm": 70,
+"k": 2500,
+"size": 0.1,
+"range": 3.5,
+"shadow": false,
+"floor": 1,
+"spec": 0,
+"prop": true
+},
+{
+"name": "brotherwing_terrarium_16",
+"pos": [
+-9.83,
+4.25,
+-3.75
+],
+"lm": 40,
+"k": 2900,
+"size": 0.1,
+"range": 1.5,
+"shadow": false,
+"floor": 1,
+"spec": 0,
+"prop": true
+},
+{
+"name": "boys_lamp_green_17",
+"pos": [
+2.06,
+4.21,
+-1.98
+],
+"lm": 230,
+"k": 2600,
+"size": 0.1,
+"range": 4,
+"shadow": true,
+"floor": 1,
+"spec": 0,
+"prop": true
+},
+{
+"name": "parents_lamp_green_18",
+"pos": [
+9.88,
+4.15,
+-1.72
+],
+"lm": 230,
+"k": 2600,
+"size": 0.1,
+"range": 4,
+"shadow": true,
+"floor": 1,
+"spec": 0,
+"prop": true
+},
+{
+"name": "parents_lamp_green_19",
+"pos": [
+9.88,
+4.15,
+-4.4
+],
+"lm": 230,
+"k": 2600,
+"size": 0.1,
+"range": 4,
+"shadow": true,
+"floor": 1,
+"spec": 0,
+"prop": true
+},
+{
+"name": "girlsright_lamp_brass_20",
+"pos": [
+4.42,
+4.07,
+-8.28
+],
+"lm": 190,
+"k": 2500,
+"size": 0.1,
+"range": 4,
+"shadow": true,
+"floor": 1,
+"spec": 0,
+"prop": true
+},
+{
+"name": "girlsleft_lamp_gold_red_21",
+"pos": [
+-3.15,
+4.15,
+-8.32
+],
+"lm": 170,
+"k": 2350,
+"size": 0.1,
+"range": 4,
+"shadow": true,
+"floor": 1,
+"spec": 0,
+"prop": true
+},
+{
+"name": "attic_attic_stove_22",
+"pos": [
+3.7,
+6.53,
+-4.3
+],
+"lm": 60,
+"k": 1800,
+"size": 0.1,
+"range": 2.5,
+"shadow": false,
+"floor": 2,
+"spec": 0,
+"prop": true
+},
+{
+"name": "attic_floor_lamp_23",
+"pos": [
+4.15,
+7.47,
+-5.45
+],
+"lm": 420,
+"k": 2650,
+"size": 0.1,
+"range": 5.5,
+"shadow": true,
+"floor": 2,
+"spec": 0,
+"prop": true
+}
+]
+}

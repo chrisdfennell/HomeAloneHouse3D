@@ -1,0 +1,385 @@
+{
+ "rooms": [
+  {
+   "name": "den",
+   "label": "Den",
+   "floor": 0,
+   "box": [
+    -10.207,
+    -6.549,
+    0.0,
+    2.75,
+    -7.858,
+    -1.0
+   ],
+   "color": "c9cfa8",
+   "energy": 0.3
+  },
+  {
+   "name": "living",
+   "label": "Living room",
+   "floor": 0,
+   "box": [
+    -6.429,
+    -1.857,
+    0.0,
+    2.75,
+    -8.6,
+    -0.2
+   ],
+   "color": "ffd29a",
+   "energy": 0.36
+  },
+  {
+   "name": "vestibule",
+   "label": "Vestibule",
+   "floor": 0,
+   "box": [
+    -1.737,
+    1.737,
+    0.0,
+    2.75,
+    -1.328,
+    -0.2
+   ],
+   "color": "ffc9a4",
+   "energy": 0.38
+  },
+  {
+   "name": "hall",
+   "label": "Stairwell",
+   "floor": 0,
+   "box": [
+    -1.737,
+    1.737,
+    0.0,
+    5.81,
+    -8.6,
+    -4.1
+   ],
+   "color": "ffc9a4",
+   "energy": 0.38
+  },
+  {
+   "name": "hall",
+   "label": "Front hall",
+   "floor": 0,
+   "box": [
+    -1.737,
+    1.737,
+    0.0,
+    2.75,
+    -8.6,
+    -1.448
+   ],
+   "color": "ffc9a4",
+   "energy": 0.38
+  },
+  {
+   "name": "dining",
+   "label": "Dining room",
+   "floor": 0,
+   "box": [
+    1.857,
+    6.429,
+    0.0,
+    2.75,
+    -5.99,
+    -0.2
+   ],
+   "color": "ffb08c",
+   "energy": 0.3
+  },
+  {
+   "name": "sunroom",
+   "label": "Sunroom",
+   "floor": 0,
+   "box": [
+    6.549,
+    10.207,
+    0.0,
+    2.75,
+    -7.858,
+    -1.0
+   ],
+   "color": "dfe4d8",
+   "energy": 0.3
+  },
+  {
+   "name": "breakfast",
+   "label": "Breakfast room",
+   "floor": 0,
+   "box": [
+    1.857,
+    6.429,
+    0.0,
+    2.75,
+    -11.54,
+    -6.11
+   ],
+   "color": "ffe0b4",
+   "energy": 0.4
+  },
+  {
+   "name": "kitchen",
+   "label": "Kitchen",
+   "floor": 0,
+   "box": [
+    6.429,
+    10.207,
+    0.0,
+    2.75,
+    -15.35,
+    -7.978
+   ],
+   "color": "ffe0b4",
+   "energy": 0.42
+  },
+  {
+   "name": "kitchenback",
+   "label": "",
+   "floor": 0,
+   "box": [
+    5.32,
+    6.429,
+    0.0,
+    2.75,
+    -15.35,
+    -11.54
+   ],
+   "color": "ffe0b4",
+   "energy": 0.42
+  },
+  {
+   "name": "powder",
+   "label": "Bathroom",
+   "floor": 0,
+   "box": [
+    -1.737,
+    1.737,
+    0.0,
+    2.36,
+    -9.87,
+    -8.8
+   ],
+   "color": "f4ead8",
+   "energy": 0.36
+  },
+  {
+   "name": "uphall",
+   "label": "Upstairs hall",
+   "floor": 1,
+   "box": [
+    -6.429,
+    6.429,
+    3.06,
+    5.81,
+    -4.1,
+    -2.95
+   ],
+   "color": "d4dcb8",
+   "energy": 0.34
+  },
+  {
+   "name": "backhall",
+   "label": "Back hall",
+   "floor": 1,
+   "box": [
+    1.857,
+    3.8,
+    3.06,
+    5.81,
+    -11.54,
+    -4.1
+   ],
+   "color": "d4dcb8",
+   "energy": 0.32
+  },
+  {
+   "name": "brother",
+   "label": "Older brother's room",
+   "floor": 1,
+   "box": [
+    -6.429,
+    -1.857,
+    3.06,
+    5.81,
+    -2.85,
+    -0.2
+   ],
+   "color": "ffd2a4",
+   "energy": 0.36
+  },
+  {
+   "name": "brotherwing",
+   "label": "",
+   "floor": 1,
+   "box": [
+    -10.207,
+    -6.549,
+    3.06,
+    5.81,
+    -4.55,
+    -1.0
+   ],
+   "color": "ffd2a4",
+   "energy": 0.36
+  },
+  {
+   "name": "bath",
+   "label": "Hall bathroom",
+   "floor": 1,
+   "box": [
+    -1.737,
+    1.737,
+    3.06,
+    5.81,
+    -2.85,
+    -0.2
+   ],
+   "color": "ffd2a4",
+   "energy": 0.36
+  },
+  {
+   "name": "boys",
+   "label": "Younger boys' room",
+   "floor": 1,
+   "box": [
+    1.857,
+    6.429,
+    3.06,
+    5.81,
+    -2.85,
+    -0.2
+   ],
+   "color": "ffd2a4",
+   "energy": 0.36
+  },
+  {
+   "name": "parents",
+   "label": "Parents' room",
+   "floor": 1,
+   "box": [
+    6.549,
+    10.207,
+    3.06,
+    5.81,
+    -5.2,
+    -1.0
+   ],
+   "color": "ffd2a4",
+   "energy": 0.36
+  },
+  {
+   "name": "parentsbath",
+   "label": "Parents' bathroom",
+   "floor": 1,
+   "box": [
+    6.549,
+    10.207,
+    3.06,
+    5.81,
+    -7.858,
+    -5.32
+   ],
+   "color": "ffd2a4",
+   "energy": 0.36
+  },
+  {
+   "name": "girlsright",
+   "label": "Girls' room",
+   "floor": 1,
+   "box": [
+    3.9,
+    6.429,
+    3.06,
+    5.81,
+    -8.6,
+    -4.2
+   ],
+   "color": "ffd2a4",
+   "energy": 0.36
+  },
+  {
+   "name": "girlsleft",
+   "label": "Second girls' room",
+   "floor": 1,
+   "box": [
+    -6.429,
+    -1.857,
+    3.06,
+    5.81,
+    -8.6,
+    -5.25
+   ],
+   "color": "ffd2a4",
+   "energy": 0.36
+  },
+  {
+   "name": "attic",
+   "label": "Attic bedroom",
+   "floor": 2,
+   "box": [
+    -4.93,
+    4.93,
+    6.11,
+    8.5,
+    -7.1,
+    -1.7
+   ],
+   "color": "ffcf98",
+   "energy": 0.32,
+   "slopes": [
+    6.1499999999999995,
+    0.72,
+    8.8,
+    6.629
+   ]
+  },
+  {
+   "name": "basement",
+   "label": "Basement",
+   "floor": -1,
+   "box": [
+    1.857,
+    10.207,
+    -2.55,
+    -0.31,
+    -11.54,
+    -2.4
+   ],
+   "color": "c9a27c",
+   "energy": 0.2
+  },
+  {
+   "name": "basementback",
+   "label": "",
+   "floor": -1,
+   "box": [
+    5.32,
+    10.207,
+    -2.55,
+    -0.31,
+    -15.35,
+    -11.54
+   ],
+   "color": "c9a27c",
+   "energy": 0.2
+  },
+  {
+   "name": "garage",
+   "label": "Garage",
+   "floor": 0,
+   "box": [
+    -17.8,
+    -10.899999999999999,
+    -0.55,
+    2.2,
+    -24.1,
+    -17.2
+   ],
+   "color": "b8b4b0",
+   "energy": 0.1
+  }
+ ]
+}

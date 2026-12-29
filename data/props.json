@@ -1,0 +1,4749 @@
+{
+"props": [
+{
+"name": "rug_hall",
+"pos": [
+0,
+0.0,
+-2.6
+],
+"rot": 0,
+"col": "none"
+},
+{
+"name": "kit_half_round_table",
+"pos": [
+1.505,
+0.0,
+-4.95
+],
+"rot": -90,
+"col": "box"
+},
+{
+"name": "telephone",
+"pos": [
+1.5,
+0.785,
+-4.72
+],
+"rot": -90,
+"col": "none",
+"id": "phone"
+},
+{
+"name": "kit_oval_mirror",
+"pos": [
+1.708,
+1.22,
+-4.95
+],
+"rot": -90,
+"col": "none"
+},
+{
+"name": "kit_sconce_ivory",
+"pos": [
+1.65,
+1.42,
+-4.33
+],
+"rot": -90,
+"col": "none"
+},
+{
+"name": "kit_sconce_ivory",
+"pos": [
+1.65,
+1.42,
+-5.57
+],
+"rot": -90,
+"col": "none"
+},
+{
+"name": "kit_hall_chair",
+"pos": [
+1.44,
+0.0,
+-3.92
+],
+"rot": -90,
+"col": "box"
+},
+{
+"name": "kit_hall_chair",
+"pos": [
+1.44,
+0.0,
+-5.92
+],
+"rot": -90,
+"col": "box"
+},
+{
+"name": "ph_side_table_tall_01",
+"pos": [
+-1.36,
+0.0,
+-1.72
+],
+"rot": 0,
+"col": "box"
+},
+{
+"name": "kit_flowers_white",
+"pos": [
+-1.36,
+0.75,
+-1.72
+],
+"rot": -54.4,
+"col": "none"
+},
+{
+"name": "ph_side_table_tall_01",
+"pos": [
+1.36,
+0.0,
+-1.72
+],
+"rot": 0,
+"col": "box"
+},
+{
+"name": "kit_flowers_white",
+"pos": [
+1.36,
+0.75,
+-1.72
+],
+"rot": 54.4,
+"col": "none"
+},
+{
+"name": "ph_potted_plant_02",
+"pos": [
+1.27,
+0.0,
+-8.12
+],
+"rot": 30,
+"col": "box"
+},
+{
+"name": "kit_toy_cars",
+"pos": [
+-0.35,
+0.0,
+-2.95
+],
+"rot": 70,
+"col": "none"
+},
+{
+"name": "ph_vintage_suitcase_1",
+"pos": [
+1.42,
+0.0,
+-6.62
+],
+"rot": -84,
+"col": "box"
+},
+{
+"name": "ph_vintage_suitcase_2",
+"pos": [
+1.1,
+0.0,
+-7.24
+],
+"rot": -64,
+"col": "box"
+},
+{
+"name": "kit_door_knob_hot",
+"pos": [
+-0.428,
+0.962,
+-0.1
+],
+"rot": 0,
+"col": "none",
+"id": "knob"
+},
+{
+"name": "kit_wreath",
+"pos": [
+0,
+1.28,
+-0.095
+],
+"rot": 0,
+"col": "none",
+"s": 0.58,
+"id": "wreath"
+},
+{
+"name": "kit_paint_can_rope",
+"pos": [
+-1.4,
+4.2,
+-8.35
+],
+"rot": -20,
+"col": "none"
+},
+{
+"name": "kit_paint_can_rope",
+"pos": [
+1.4,
+4.2,
+-8.35
+],
+"rot": 20,
+"col": "none"
+},
+{
+"name": "kit_christmas_tree",
+"pos": [
+-5.4,
+0.0,
+-7.2
+],
+"rot": 40,
+"col": "post",
+"s": 1.16
+},
+{
+"name": "toy_train",
+"pos": [
+-5.4,
+0.0,
+-7.2
+],
+"rot": 0,
+"col": "none",
+"id": "train"
+},
+{
+"name": "kit_present_1",
+"pos": [
+-6.12,
+0.0,
+-5.92
+],
+"rot": 15,
+"col": "box"
+},
+{
+"name": "kit_present_6",
+"pos": [
+-6.1,
+0.26,
+-5.95
+],
+"rot": -20,
+"col": "none"
+},
+{
+"name": "kit_present_2",
+"pos": [
+-5.66,
+0.0,
+-5.86
+],
+"rot": -10,
+"col": "box"
+},
+{
+"name": "kit_present_3",
+"pos": [
+-5.1,
+0.0,
+-5.98
+],
+"rot": 24,
+"col": "box"
+},
+{
+"name": "kit_present_4",
+"pos": [
+-5.12,
+0.15,
+-6.0
+],
+"rot": 50,
+"col": "none"
+},
+{
+"name": "kit_present_5",
+"pos": [
+-5.52,
+0.0,
+-5.42
+],
+"rot": 35,
+"col": "box"
+},
+{
+"name": "kit_rug_red",
+"pos": [
+-3.95,
+0.0,
+-5.95
+],
+"rot": 90,
+"col": "none",
+"s": 1.05
+},
+{
+"name": "ph_sofa_02_green",
+"pos": [
+-3.95,
+0.0,
+-4.95
+],
+"rot": 180,
+"col": "box"
+},
+{
+"name": "ph_throw_pillows_01_1_red",
+"pos": [
+-4.52,
+0.4,
+-5.0
+],
+"rot": 165,
+"col": "none"
+},
+{
+"name": "ph_throw_pillows_01_2_green",
+"pos": [
+-3.4,
+0.4,
+-5.0
+],
+"rot": 195,
+"col": "none"
+},
+{
+"name": "kit_sofa_table",
+"pos": [
+-3.95,
+0.0,
+-4.31
+],
+"rot": 0,
+"col": "box"
+},
+{
+"name": "kit_lamp_red",
+"pos": [
+-4.72,
+0.76,
+-4.31
+],
+"rot": 0,
+"col": "none"
+},
+{
+"name": "kit_lamp_red",
+"pos": [
+-3.18,
+0.76,
+-4.31
+],
+"rot": 0,
+"col": "none"
+},
+{
+"name": "kit_nutcracker_1",
+"pos": [
+-4.32,
+0.76,
+-4.31
+],
+"rot": 12,
+"col": "none"
+},
+{
+"name": "kit_nutcracker_2",
+"pos": [
+-3.95,
+0.76,
+-4.31
+],
+"rot": 0,
+"col": "none"
+},
+{
+"name": "kit_nutcracker_3",
+"pos": [
+-3.58,
+0.76,
+-4.31
+],
+"rot": -14,
+"col": "none"
+},
+{
+"name": "ph_coffeetable_01_mahogany",
+"pos": [
+-3.9,
+0.0,
+-6.12
+],
+"rot": 0,
+"col": "box"
+},
+{
+"name": "cookies",
+"pos": [
+-3.72,
+0.52,
+-6.1
+],
+"rot": 0,
+"col": "none"
+},
+{
+"name": "kit_flowers_red",
+"pos": [
+-4.32,
+0.52,
+-6.12
+],
+"rot": 8,
+"col": "none",
+"s": 0.7
+},
+{
+"name": "ph_armchair_01_flowers",
+"pos": [
+-2.52,
+0.0,
+-7.02
+],
+"rot": -65,
+"col": "box"
+},
+{
+"name": "ph_ottoman_01_flowers",
+"pos": [
+-3.26,
+0.0,
+-6.96
+],
+"rot": -65,
+"col": "box",
+"s": 0.9
+},
+{
+"name": "ph_vintage_cabinet_01",
+"pos": [
+-2.178,
+0.0,
+-5.62
+],
+"rot": -90,
+"col": "box",
+"s": 0.94
+},
+{
+"name": "ph_side_table_01",
+"pos": [
+-6.198,
+0.0,
+-4.35
+],
+"rot": 90,
+"col": "box"
+},
+{
+"name": "kit_lamp_red",
+"pos": [
+-6.14,
+0.55,
+-4.35
+],
+"rot": 90,
+"col": "none"
+},
+{
+"name": "kit_landscape_gold_1",
+"pos": [
+-6.399,
+1.42,
+-4.75
+],
+"rot": 90,
+"col": "none"
+},
+{
+"name": "ph_side_table_tall_01",
+"pos": [
+-2.78,
+0.0,
+-4.8
+],
+"rot": 0,
+"col": "box"
+},
+{
+"name": "music_box",
+"pos": [
+-2.78,
+0.76,
+-4.8
+],
+"rot": 180,
+"col": "none",
+"id": "music"
+},
+{
+"name": "kit_grand_piano",
+"pos": [
+-5.5,
+0.0,
+-1.22
+],
+"rot": 90,
+"col": "box",
+"id": "piano"
+},
+{
+"name": "kit_piano_bench",
+"pos": [
+-4.36,
+0.0,
+-1.22
+],
+"rot": 90,
+"col": "box"
+},
+{
+"name": "kit_wing_chair",
+"pos": [
+-2.5,
+0.0,
+-1.02
+],
+"rot": -145,
+"col": "box"
+},
+{
+"name": "ph_side_table_tall_01",
+"pos": [
+-3.3,
+0.0,
+-0.62
+],
+"rot": 0,
+"col": "box"
+},
+{
+"name": "kit_lamp_gold_red",
+"pos": [
+-3.3,
+0.76,
+-0.62
+],
+"rot": 180,
+"col": "none"
+},
+{
+"name": "kit_floor_lamp",
+"pos": [
+-2.22,
+0.0,
+-8.22
+],
+"rot": 0,
+"col": "box"
+},
+{
+"name": "kit_landscape_gold_3",
+"pos": [
+-4.21,
+1.5,
+-8.565
+],
+"rot": 0,
+"col": "none"
+},
+{
+"name": "ph_mantel_clock_01",
+"pos": [
+-4.21,
+1.215,
+-8.47
+],
+"rot": 0,
+"col": "none"
+},
+{
+"name": "ph_brass_candleholders_3",
+"pos": [
+-5.01,
+1.215,
+-8.47
+],
+"rot": 0,
+"col": "none"
+},
+{
+"name": "ph_standing_picture_frame_01",
+"pos": [
+-4.68,
+1.215,
+-8.47
+],
+"rot": 12,
+"col": "none"
+},
+{
+"name": "ph_brass_candleholders_3",
+"pos": [
+-3.41,
+1.215,
+-8.47
+],
+"rot": 0,
+"col": "none"
+},
+{
+"name": "ph_standing_picture_frame_02",
+"pos": [
+-3.74,
+1.215,
+-8.47
+],
+"rot": -12,
+"col": "none"
+},
+{
+"name": "kit_stocking_1",
+"pos": [
+-4.996,
+0.665,
+-8.312
+],
+"rot": 0,
+"col": "none",
+"s": 0.8
+},
+{
+"name": "kit_stocking_2",
+"pos": [
+-4.734,
+0.665,
+-8.312
+],
+"rot": 3,
+"col": "none",
+"s": 0.8
+},
+{
+"name": "kit_stocking_3",
+"pos": [
+-4.472,
+0.665,
+-8.312
+],
+"rot": -2,
+"col": "none",
+"s": 0.8
+},
+{
+"name": "kit_stocking_4",
+"pos": [
+-4.21,
+0.665,
+-8.312
+],
+"rot": 0,
+"col": "none",
+"s": 0.8
+},
+{
+"name": "kit_stocking_5",
+"pos": [
+-3.948,
+0.665,
+-8.312
+],
+"rot": 2,
+"col": "none",
+"s": 0.8
+},
+{
+"name": "kit_stocking_6",
+"pos": [
+-3.686,
+0.665,
+-8.312
+],
+"rot": -3,
+"col": "none",
+"s": 0.8
+},
+{
+"name": "kit_stocking_7",
+"pos": [
+-3.424,
+0.665,
+-8.312
+],
+"rot": 1,
+"col": "none",
+"s": 0.8
+},
+{
+"name": "kit_glass_ornaments",
+"pos": [
+-2.95,
+0.0,
+-8.22
+],
+"rot": 4,
+"col": "none"
+},
+{
+"name": "kit_flowers_red",
+"pos": [
+-6.12,
+0.0,
+-8.34
+],
+"rot": 0,
+"col": "box",
+"s": 1.2
+},
+{
+"name": "kit_den_shelves",
+"pos": [
+-8.38,
+0.0,
+-7.577
+],
+"rot": 0,
+"col": "box"
+},
+{
+"name": "television_set",
+"pos": [
+-8.38,
+0.455,
+-7.6
+],
+"rot": 0,
+"col": "none",
+"s": 0.735,
+"id": "tv"
+},
+{
+"name": "kit_board_games",
+"pos": [
+-9.52,
+0.8,
+-7.5
+],
+"rot": 14,
+"col": "none"
+},
+{
+"name": "ph_vintage_video_camera",
+"pos": [
+-7.2,
+0.8,
+-7.48
+],
+"rot": -20,
+"col": "none"
+},
+{
+"name": "kit_rug_second",
+"pos": [
+-8.38,
+0.0,
+-5.75
+],
+"rot": 90,
+"col": "none",
+"s": 1.15
+},
+{
+"name": "kit_armchair",
+"pos": [
+-8.38,
+0.0,
+-4.45
+],
+"rot": 180,
+"col": "box"
+},
+{
+"name": "ph_side_table_tall_01",
+"pos": [
+-7.68,
+0.0,
+-4.5
+],
+"rot": 0,
+"col": "box"
+},
+{
+"name": "kit_ice_cream",
+"pos": [
+-7.68,
+0.76,
+-4.52
+],
+"rot": 30,
+"col": "none"
+},
+{
+"name": "ph_sofa_02_oxblood",
+"pos": [
+-9.592,
+0.0,
+-3.75
+],
+"rot": 90,
+"col": "box"
+},
+{
+"name": "ph_throw_pillows_01_1_green",
+"pos": [
+-9.7,
+0.4,
+-3.2
+],
+"rot": 80,
+"col": "none"
+},
+{
+"name": "ph_side_table_01",
+"pos": [
+-9.826,
+0.0,
+-5.35
+],
+"rot": 90,
+"col": "box"
+},
+{
+"name": "kit_lamp_green",
+"pos": [
+-9.76,
+0.55,
+-5.35
+],
+"rot": 90,
+"col": "none"
+},
+{
+"name": "kit_desk_den",
+"pos": [
+-8.35,
+0.0,
+-1.55
+],
+"rot": 0,
+"col": "box"
+},
+{
+"name": "ph_dining_chair_02",
+"pos": [
+-8.35,
+0.0,
+-2.12
+],
+"rot": 12,
+"col": "box"
+},
+{
+"name": "kit_banker_lamp",
+"pos": [
+-8.75,
+0.78,
+-1.42
+],
+"rot": 180,
+"col": "none"
+},
+{
+"name": "ph_binder_notebook_1",
+"pos": [
+-8.38,
+0.78,
+-1.62
+],
+"rot": 170,
+"col": "none"
+},
+{
+"name": "kit_landscape_gold_2",
+"pos": [
+-6.58,
+1.45,
+-4.75
+],
+"rot": -90,
+"col": "none"
+},
+{
+"name": "kit_landscape_gold_1",
+"pos": [
+-6.58,
+1.4,
+-5.95
+],
+"rot": -90,
+"col": "none"
+},
+{
+"name": "kit_photo_frame_1",
+"pos": [
+-10.191,
+1.5,
+-6.1
+],
+"rot": 90,
+"col": "none"
+},
+{
+"name": "ph_potted_plant_01",
+"pos": [
+-9.68,
+0.0,
+-1.62
+],
+"rot": 90,
+"col": "box",
+"s": 0.75
+},
+{
+"name": "kit_remote",
+"pos": [
+-7.6,
+0.76,
+-4.36
+],
+"rot": 10,
+"col": "none"
+},
+{
+"name": "kit_rug_red",
+"pos": [
+4.14,
+0.0,
+-3.6
+],
+"rot": 0,
+"col": "none",
+"s": 1.2
+},
+{
+"name": "kit_dining_table_long",
+"pos": [
+4.14,
+0.0,
+-3.6
+],
+"rot": 0,
+"col": "box"
+},
+{
+"name": "kit_hall_chair",
+"pos": [
+3.32,
+0.0,
+-2.92
+],
+"rot": 184,
+"col": "box"
+},
+{
+"name": "kit_hall_chair",
+"pos": [
+3.32,
+0.0,
+-4.28
+],
+"rot": 0,
+"col": "box"
+},
+{
+"name": "kit_hall_chair",
+"pos": [
+4.14,
+0.0,
+-2.92
+],
+"rot": 180,
+"col": "box"
+},
+{
+"name": "kit_hall_chair",
+"pos": [
+4.14,
+0.0,
+-4.28
+],
+"rot": -3,
+"col": "box"
+},
+{
+"name": "kit_hall_chair",
+"pos": [
+4.96,
+0.0,
+-2.92
+],
+"rot": 175,
+"col": "box"
+},
+{
+"name": "kit_hall_chair",
+"pos": [
+4.96,
+0.0,
+-4.28
+],
+"rot": 4,
+"col": "box"
+},
+{
+"name": "kit_hall_chair",
+"pos": [
+2.62,
+0.0,
+-3.6
+],
+"rot": 90,
+"col": "box"
+},
+{
+"name": "kit_hall_chair",
+"pos": [
+5.66,
+0.0,
+-3.6
+],
+"rot": -90,
+"col": "box"
+},
+{
+"name": "kit_centerpiece",
+"pos": [
+4.14,
+0.76,
+-3.6
+],
+"rot": 0,
+"col": "none"
+},
+{
+"name": "ph_brass_candleholders_2",
+"pos": [
+3.42,
+0.76,
+-3.6
+],
+"rot": 0,
+"col": "none"
+},
+{
+"name": "ph_brass_candleholders_2",
+"pos": [
+4.86,
+0.76,
+-3.6
+],
+"rot": 0,
+"col": "none"
+},
+{
+"name": "kit_china_cabinet",
+"pos": [
+4.18,
+0.0,
+-5.722
+],
+"rot": 0,
+"col": "box"
+},
+{
+"name": "kit_sideboard",
+"pos": [
+6.159,
+0.0,
+-4.68
+],
+"rot": -90,
+"col": "box"
+},
+{
+"name": "kit_lamp_red",
+"pos": [
+6.16,
+0.95,
+-5.32
+],
+"rot": -90,
+"col": "none"
+},
+{
+"name": "kit_lamp_red",
+"pos": [
+6.16,
+0.95,
+-4.04
+],
+"rot": -90,
+"col": "none"
+},
+{
+"name": "kit_flowers_red",
+"pos": [
+6.14,
+0.95,
+-4.68
+],
+"rot": 0,
+"col": "none"
+},
+{
+"name": "ph_fancy_picture_frame_02",
+"pos": [
+6.378,
+1.52,
+-4.68
+],
+"rot": -90,
+"col": "none"
+},
+{
+"name": "ph_vintage_grandfather_clock_01",
+"pos": [
+4.19,
+0.0,
+-0.419
+],
+"rot": 180,
+"col": "box",
+"id": "clock"
+},
+{
+"name": "ph_potted_plant_02",
+"pos": [
+2.28,
+0.0,
+-0.66
+],
+"rot": 20,
+"col": "box"
+},
+{
+"name": "kit_flowers_red",
+"pos": [
+6.05,
+0.0,
+-0.62
+],
+"rot": 0,
+"col": "box",
+"s": 1.3
+},
+{
+"name": "kit_landscape_gold_2",
+"pos": [
+1.887,
+1.42,
+-4.75
+],
+"rot": 90,
+"col": "none"
+},
+{
+"name": "kit_feathers",
+"pos": [
+2.35,
+0.0,
+-5.0
+],
+"rot": 30,
+"col": "none"
+},
+{
+"name": "kit_fan_old",
+"pos": [
+2.15,
+0.0,
+-5.55
+],
+"rot": 35,
+"col": "box"
+},
+{
+"name": "kit_rug_second",
+"pos": [
+8.55,
+0.0,
+-3.75
+],
+"rot": 90,
+"col": "none"
+},
+{
+"name": "ph_sofa_03",
+"pos": [
+9.539,
+0.0,
+-3.55
+],
+"rot": -90,
+"col": "box"
+},
+{
+"name": "ph_coffee_table_round_01_walnut",
+"pos": [
+8.25,
+0.0,
+-3.65
+],
+"rot": 0,
+"col": "box"
+},
+{
+"name": "ph_chess_set",
+"pos": [
+8.25,
+0.49,
+-3.65
+],
+"rot": 25,
+"col": "none"
+},
+{
+"name": "ph_rockingchair_01",
+"pos": [
+7.05,
+0.0,
+-5.85
+],
+"rot": 75,
+"col": "box"
+},
+{
+"name": "ph_mid_century_lounge_chair",
+"pos": [
+9.38,
+0.0,
+-6.15
+],
+"rot": -40,
+"col": "box"
+},
+{
+"name": "kit_bookshelf",
+"pos": [
+8.35,
+0.0,
+-7.693
+],
+"rot": 0,
+"col": "box"
+},
+{
+"name": "kit_bookshelf",
+"pos": [
+9.4,
+0.0,
+-7.693
+],
+"rot": 0,
+"col": "box"
+},
+{
+"name": "ph_potted_plant_01",
+"pos": [
+7.14,
+0.0,
+-7.3
+],
+"rot": 70,
+"col": "box",
+"s": 0.9
+},
+{
+"name": "ph_side_table_01",
+"pos": [
+9.72,
+0.0,
+-1.55
+],
+"rot": -90,
+"col": "box"
+},
+{
+"name": "kit_lamp_brass",
+"pos": [
+9.72,
+0.55,
+-1.55
+],
+"rot": -90,
+"col": "none"
+},
+{
+"name": "ph_potted_plant_02",
+"pos": [
+7.1,
+0.0,
+-1.55
+],
+"rot": 100,
+"col": "box"
+},
+{
+"name": "ph_hanging_picture_frame_02",
+"pos": [
+6.572,
+1.45,
+-5.6
+],
+"rot": 90,
+"col": "none"
+},
+{
+"name": "kit_breakfast_table",
+"pos": [
+4.72,
+0.0,
+-8.85
+],
+"rot": 90,
+"col": "box"
+},
+{
+"name": "kit_breakfast_chair",
+"pos": [
+3.98,
+0.0,
+-9.28
+],
+"rot": 90,
+"col": "box"
+},
+{
+"name": "kit_breakfast_chair",
+"pos": [
+5.46,
+0.0,
+-9.28
+],
+"rot": -90,
+"col": "box"
+},
+{
+"name": "kit_breakfast_chair",
+"pos": [
+3.98,
+0.0,
+-8.42
+],
+"rot": 90,
+"col": "box"
+},
+{
+"name": "kit_breakfast_chair",
+"pos": [
+5.46,
+0.0,
+-8.42
+],
+"rot": -90,
+"col": "box"
+},
+{
+"name": "kit_breakfast_chair",
+"pos": [
+4.72,
+0.0,
+-10.02
+],
+"rot": 0,
+"col": "box"
+},
+{
+"name": "kit_breakfast_chair",
+"pos": [
+4.72,
+0.0,
+-7.68
+],
+"rot": 180,
+"col": "box"
+},
+{
+"name": "kit_scene_breakfast",
+"pos": [
+4.55,
+0.76,
+-9.2
+],
+"rot": 80,
+"col": "none"
+},
+{
+"name": "ph_wooden_bowl_01",
+"pos": [
+4.76,
+0.76,
+-8.72
+],
+"rot": 0,
+"col": "none"
+},
+{
+"name": "ph_food_apple_01",
+"pos": [
+4.71,
+0.79,
+-8.7
+],
+"rot": 0,
+"col": "none"
+},
+{
+"name": "ph_food_apple_01",
+"pos": [
+4.83,
+0.79,
+-8.74
+],
+"rot": 80,
+"col": "none"
+},
+{
+"name": "ph_food_apple_01",
+"pos": [
+4.75,
+0.79,
+-8.8
+],
+"rot": 160,
+"col": "none"
+},
+{
+"name": "kit_mug",
+"pos": [
+5.1,
+0.76,
+-8.75
+],
+"rot": 140,
+"col": "none"
+},
+{
+"name": "school",
+"pos": [
+4.7,
+0.76,
+-8.16
+],
+"rot": 185,
+"col": "none"
+},
+{
+"name": "shirt_chair",
+"pos": [
+5.665,
+0.0,
+-8.42
+],
+"rot": -90,
+"col": "none"
+},
+{
+"name": "coat_heap",
+"pos": [
+3.55,
+0.5,
+-11.22
+],
+"rot": 20,
+"col": "none"
+},
+{
+"name": "backpack",
+"pos": [
+4.42,
+0.5,
+-11.15
+],
+"rot": 10,
+"col": "none"
+},
+{
+"name": "sneakers",
+"pos": [
+3.35,
+0.0,
+-10.7
+],
+"rot": 160,
+"col": "none"
+},
+{
+"name": "ph_wicker_basket_02_1",
+"pos": [
+5.95,
+0.0,
+-11.2
+],
+"rot": 20,
+"col": "box"
+},
+{
+"name": "kit_dish_cupboard",
+"pos": [
+4.18,
+0.0,
+-6.346
+],
+"rot": 180,
+"col": "box"
+},
+{
+"name": "child_family",
+"pos": [
+2.965,
+1.62,
+-8.25
+],
+"rot": 90,
+"col": "none"
+},
+{
+"name": "child_snowman",
+"pos": [
+2.965,
+1.5,
+-8.62
+],
+"rot": 90,
+"col": "none"
+},
+{
+"name": "child_house",
+"pos": [
+2.965,
+1.66,
+-9.02
+],
+"rot": 90,
+"col": "none"
+},
+{
+"name": "child_spider",
+"pos": [
+2.965,
+1.48,
+-9.36
+],
+"rot": 90,
+"col": "none"
+},
+{
+"name": "kit_landscape_gold_3",
+"pos": [
+2.99,
+1.45,
+-10.05
+],
+"rot": 90,
+"col": "none"
+},
+{
+"name": "kit_window_seat",
+"pos": [
+3.93,
+0.0,
+-11.27
+],
+"rot": 0,
+"col": "box"
+},
+{
+"name": "kit_chandelier_white",
+"pos": [
+4.72,
+2.15,
+-8.85
+],
+"rot": 0,
+"col": "none"
+},
+{
+"name": "ph_wall_clock",
+"pos": [
+6.4,
+1.75,
+-7.05
+],
+"rot": -90,
+"col": "none"
+},
+{
+"name": "kit_chest_white",
+"pos": [
+6.18,
+0.0,
+-7.05
+],
+"rot": -90,
+"col": "box"
+},
+{
+"name": "kit_flowers_red",
+"pos": [
+6.18,
+0.83,
+-7.05
+],
+"rot": 0,
+"col": "none"
+},
+{
+"name": "kit_fridge_black",
+"pos": [
+9.825,
+0.0,
+-8.5
+],
+"rot": -90,
+"col": "box"
+},
+{
+"name": "kit_cabinet_base",
+"pos": [
+9.887,
+0.0,
+-9.36
+],
+"rot": -90,
+"col": "box"
+},
+{
+"name": "kit_cabinet_base",
+"pos": [
+9.887,
+0.0,
+-10.26
+],
+"rot": -90,
+"col": "box"
+},
+{
+"name": "kit_own_sink",
+"pos": [
+9.887,
+0.0,
+-11.16
+],
+"rot": -90,
+"col": "box"
+},
+{
+"name": "kit_cabinet_base",
+"pos": [
+9.887,
+0.0,
+-12.06
+],
+"rot": -90,
+"col": "box"
+},
+{
+"name": "kit_cabinet_base",
+"pos": [
+9.887,
+0.0,
+-12.96
+],
+"rot": -90,
+"col": "box"
+},
+{
+"name": "kit_cabinet_base",
+"pos": [
+9.887,
+0.0,
+-13.86
+],
+"rot": -90,
+"col": "box"
+},
+{
+"name": "kit_cabinet_base",
+"pos": [
+9.887,
+0.0,
+-14.76
+],
+"rot": -90,
+"col": "box"
+},
+{
+"name": "kit_cabinet_wall",
+"pos": [
+10.009,
+1.45,
+-9.36
+],
+"rot": -90,
+"col": "none"
+},
+{
+"name": "kit_cabinet_wall",
+"pos": [
+10.009,
+1.45,
+-12.2
+],
+"rot": -90,
+"col": "none"
+},
+{
+"name": "kit_cabinet_wall",
+"pos": [
+10.009,
+1.45,
+-14.42
+],
+"rot": -90,
+"col": "none"
+},
+{
+"name": "kit_cabinet_base",
+"pos": [
+5.64,
+0.0,
+-12.02
+],
+"rot": 90,
+"col": "box"
+},
+{
+"name": "kit_cabinet_base",
+"pos": [
+5.64,
+0.0,
+-12.92
+],
+"rot": 90,
+"col": "box"
+},
+{
+"name": "kit_cabinet_base",
+"pos": [
+5.64,
+0.0,
+-13.82
+],
+"rot": 90,
+"col": "box"
+},
+{
+"name": "kit_cabinet_base",
+"pos": [
+5.64,
+0.0,
+-14.72
+],
+"rot": 90,
+"col": "box"
+},
+{
+"name": "kit_cabinet_wall",
+"pos": [
+5.515,
+1.45,
+-12.02
+],
+"rot": 90,
+"col": "none"
+},
+{
+"name": "kit_cabinet_wall",
+"pos": [
+5.515,
+1.45,
+-12.92
+],
+"rot": 90,
+"col": "none"
+},
+{
+"name": "kit_kitchen_island",
+"pos": [
+8.12,
+0.0,
+-10.75
+],
+"rot": 90,
+"col": "box"
+},
+{
+"name": "kit_kitchen_island",
+"pos": [
+8.12,
+0.0,
+-12.59
+],
+"rot": 90,
+"col": "box"
+},
+{
+"name": "kit_spindle_stool",
+"pos": [
+7.34,
+0.0,
+-10.35
+],
+"rot": 98,
+"col": "box"
+},
+{
+"name": "kit_spindle_stool",
+"pos": [
+7.34,
+0.0,
+-11.25
+],
+"rot": 78,
+"col": "box"
+},
+{
+"name": "kit_spindle_stool",
+"pos": [
+7.34,
+0.0,
+-12.15
+],
+"rot": 95,
+"col": "box"
+},
+{
+"name": "kit_spindle_stool",
+"pos": [
+7.34,
+0.0,
+-13.05
+],
+"rot": 110,
+"col": "box"
+},
+{
+"name": "kit_pan_rack",
+"pos": [
+8.12,
+1.8,
+-11.67
+],
+"rot": -90,
+"col": "none",
+"s": 1.02
+},
+{
+"name": "kit_microwave_white",
+"pos": [
+9.92,
+0.92,
+-9.42
+],
+"rot": -90,
+"col": "none"
+},
+{
+"name": "kit_coffee_maker",
+"pos": [
+9.95,
+0.92,
+-9.92
+],
+"rot": -80,
+"col": "none"
+},
+{
+"name": "dishes",
+"pos": [
+9.86,
+0.92,
+-10.42
+],
+"rot": -90,
+"col": "none"
+},
+{
+"name": "ph_all_purpose_cleaner",
+"pos": [
+10.02,
+0.92,
+-11.72
+],
+"rot": -70,
+"col": "none"
+},
+{
+"name": "ph_lemon",
+"pos": [
+9.75,
+0.92,
+-12.62
+],
+"rot": 20,
+"col": "none"
+},
+{
+"name": "ph_lemon",
+"pos": [
+9.7,
+0.92,
+-12.72
+],
+"rot": 110,
+"col": "none"
+},
+{
+"name": "ph_wooden_spoon",
+"pos": [
+9.72,
+0.92,
+-13.25
+],
+"rot": 40,
+"col": "none"
+},
+{
+"name": "kit_dish_rack",
+"pos": [
+9.93,
+0.92,
+-12.05
+],
+"rot": -90,
+"col": "none"
+},
+{
+"name": "kit_pots_red",
+"pos": [
+9.92,
+0.92,
+-12.95
+],
+"rot": -60,
+"col": "none"
+},
+{
+"name": "kit_cookie_plate",
+"pos": [
+9.8,
+0.92,
+-13.75
+],
+"rot": 0,
+"col": "none"
+},
+{
+"name": "ph_wicker_basket_01",
+"pos": [
+9.9,
+0.92,
+-14.7
+],
+"rot": -80,
+"col": "none"
+},
+{
+"name": "ph_bananas_1",
+"pos": [
+9.9,
+0.95,
+-14.62
+],
+"rot": -40,
+"col": "none"
+},
+{
+"name": "fridge_front",
+"pos": [
+9.44,
+0.0,
+-8.5
+],
+"rot": -90,
+"col": "none"
+},
+{
+"name": "mail",
+"pos": [
+8.22,
+0.92,
+-10.12
+],
+"rot": 80,
+"col": "none"
+},
+{
+"name": "kit_party_red",
+"pos": [
+8.05,
+0.92,
+-10.75
+],
+"rot": 80,
+"col": "none"
+},
+{
+"name": "tickets",
+"pos": [
+8.0,
+0.92,
+-12.18
+],
+"rot": 100,
+"col": "none"
+},
+{
+"name": "ph_camera_01",
+"pos": [
+8.34,
+0.92,
+-12.32
+],
+"rot": 60,
+"col": "none"
+},
+{
+"name": "ph_jug_01",
+"pos": [
+8.33,
+0.92,
+-11.35
+],
+"rot": 40,
+"col": "none"
+},
+{
+"name": "ph_tea_set_01_2",
+"pos": [
+7.92,
+0.92,
+-11.3
+],
+"rot": 10,
+"col": "none"
+},
+{
+"name": "ph_tea_set_01_7",
+"pos": [
+8.3,
+0.92,
+-12.85
+],
+"rot": 130,
+"col": "none"
+},
+{
+"name": "backpack",
+"pos": [
+7.95,
+0.0,
+-15.08
+],
+"rot": 14,
+"col": "none"
+},
+{
+"name": "backpack",
+"pos": [
+8.36,
+0.0,
+-14.98
+],
+"rot": -24,
+"col": "none"
+},
+{
+"name": "sneakers",
+"pos": [
+7.32,
+0.0,
+-14.62
+],
+"rot": 24,
+"col": "none"
+},
+{
+"name": "ph_rubber_boots_1",
+"pos": [
+6.22,
+0.0,
+-15.18
+],
+"rot": 40,
+"col": "none"
+},
+{
+"name": "slippers",
+"pos": [
+7.0,
+0.0,
+-9.2
+],
+"rot": 120,
+"col": "none"
+},
+{
+"name": "child_house",
+"pos": [
+7.35,
+1.55,
+-7.984
+],
+"rot": 180,
+"col": "none"
+},
+{
+"name": "child_family",
+"pos": [
+7.8,
+1.42,
+-7.984
+],
+"rot": 180,
+"col": "none"
+},
+{
+"name": "child_spider",
+"pos": [
+7.38,
+1.18,
+-7.984
+],
+"rot": 180,
+"col": "none"
+},
+{
+"name": "kit_marble_tools",
+"pos": [
+8.16,
+0.92,
+-11.75
+],
+"rot": 75,
+"col": "none"
+},
+{
+"name": "kit_spider_book",
+"pos": [
+8.0,
+0.92,
+-12.55
+],
+"rot": 105,
+"col": "none"
+},
+{
+"name": "ph_carrot_cake",
+"pos": [
+8.2,
+0.92,
+-13.1
+],
+"rot": 0,
+"col": "none"
+},
+{
+"name": "kit_junk_drawer",
+"pos": [
+5.62,
+0.92,
+-12.1
+],
+"rot": 90,
+"col": "none"
+},
+{
+"name": "ph_vintage_electric_kettle",
+"pos": [
+5.58,
+0.92,
+-13.0
+],
+"rot": 60,
+"col": "none"
+},
+{
+"name": "ph_wooden_cutting_board",
+"pos": [
+5.7,
+0.92,
+-13.85
+],
+"rot": 85,
+"col": "none"
+},
+{
+"name": "ph_wine_bottles_01_2",
+"pos": [
+5.52,
+0.92,
+-14.6
+],
+"rot": 0,
+"col": "none"
+},
+{
+"name": "ph_wine_bottles_01_4",
+"pos": [
+5.6,
+0.92,
+-14.75
+],
+"rot": 0,
+"col": "none"
+},
+{
+"name": "ph_metal_trash_can_1",
+"pos": [
+9.0,
+0.0,
+-15.02
+],
+"rot": 0,
+"col": "box",
+"s": 0.8
+},
+{
+"name": "ph_wooden_broom",
+"pos": [
+7.42,
+0.0,
+-15.27
+],
+"rot": 0,
+"col": "box"
+},
+{
+"name": "kit_toilet",
+"pos": [
+-1.36,
+0.0,
+-9.33
+],
+"rot": 90,
+"col": "box"
+},
+{
+"name": "washbasin",
+"pos": [
+1.5,
+0.0,
+-9.38
+],
+"rot": -90,
+"col": "box"
+},
+{
+"name": "rug_hall",
+"pos": [
+0,
+3.06,
+-3.5
+],
+"rot": 90,
+"col": "none"
+},
+{
+"name": "rug_hall",
+"pos": [
+-4.2,
+3.06,
+-3.5
+],
+"rot": 90,
+"col": "none"
+},
+{
+"name": "rug_hall",
+"pos": [
+4.2,
+3.06,
+-3.5
+],
+"rot": 90,
+"col": "none"
+},
+{
+"name": "ph_side_table_tall_01",
+"pos": [
+-4.3,
+3.06,
+-3.88
+],
+"rot": 0,
+"col": "box"
+},
+{
+"name": "kit_flowers_red",
+"pos": [
+-4.3,
+3.82,
+-3.88
+],
+"rot": 0,
+"col": "none"
+},
+{
+"name": "ph_side_table_tall_01",
+"pos": [
+5.15,
+3.06,
+-3.88
+],
+"rot": 0,
+"col": "box"
+},
+{
+"name": "kit_lamp_red",
+"pos": [
+5.15,
+3.82,
+-3.88
+],
+"rot": 0,
+"col": "none"
+},
+{
+"name": "kit_sconce_green",
+"pos": [
+-1.9,
+4.68,
+-3.04
+],
+"rot": 180,
+"col": "none"
+},
+{
+"name": "kit_sconce_green",
+"pos": [
+2.05,
+4.68,
+-3.04
+],
+"rot": 180,
+"col": "none"
+},
+{
+"name": "kit_sconce_green",
+"pos": [
+4.6,
+4.68,
+-3.04
+],
+"rot": 180,
+"col": "none"
+},
+{
+"name": "kit_photo_frame_1",
+"pos": [
+-4.75,
+4.61,
+-2.966
+],
+"rot": 180,
+"col": "none"
+},
+{
+"name": "kit_photo_frame_3",
+"pos": [
+-0.55,
+4.61,
+-2.966
+],
+"rot": 180,
+"col": "none"
+},
+{
+"name": "kit_photo_frame_2",
+"pos": [
+5.45,
+4.61,
+-2.966
+],
+"rot": 180,
+"col": "none"
+},
+{
+"name": "kit_landscape_gold_2",
+"pos": [
+-4.3,
+4.68,
+-4.069
+],
+"rot": 0,
+"col": "none"
+},
+{
+"name": "kit_string_ball",
+"pos": [
+1.0,
+3.06,
+-3.45
+],
+"rot": 40,
+"col": "none"
+},
+{
+"name": "kit_bed_dark",
+"pos": [
+-2.93,
+3.06,
+-0.84
+],
+"rot": -90,
+"col": "box"
+},
+{
+"name": "ph_classicnightstand_01_mahogany",
+"pos": [
+-2.12,
+3.06,
+-1.72
+],
+"rot": -90,
+"col": "box"
+},
+{
+"name": "ph_alarm_clock_01",
+"pos": [
+-2.12,
+3.76,
+-1.6
+],
+"rot": -70,
+"col": "none"
+},
+{
+"name": "ph_desk_lamp_arm_01",
+"pos": [
+-2.15,
+3.76,
+-1.9
+],
+"rot": -90,
+"col": "none",
+"s": 0.7
+},
+{
+"name": "kit_photo_frame_6",
+"pos": [
+-6.413,
+4.56,
+-0.8
+],
+"rot": 90,
+"col": "none"
+},
+{
+"name": "kit_dresser",
+"pos": [
+-4.85,
+3.06,
+-0.629
+],
+"rot": 180,
+"col": "box"
+},
+{
+"name": "quilt_dark",
+"pos": [
+-2.93,
+3.06,
+-0.84
+],
+"rot": -90,
+"col": "none"
+},
+{
+"name": "poster_night",
+"pos": [
+-5.42,
+4.68,
+-2.844
+],
+"rot": 0,
+"col": "none"
+},
+{
+"name": "poster_space",
+"pos": [
+-1.863,
+4.76,
+-1.55
+],
+"rot": -90,
+"col": "none"
+},
+{
+"name": "sweater_green_floor",
+"pos": [
+-3.75,
+3.06,
+-1.95
+],
+"rot": 40,
+"col": "none"
+},
+{
+"name": "jeans_floor",
+"pos": [
+-5.25,
+3.06,
+-1.65
+],
+"rot": -65,
+"col": "none"
+},
+{
+"name": "sneakers",
+"pos": [
+-3.55,
+3.06,
+-2.5
+],
+"rot": 80,
+"col": "none"
+},
+{
+"name": "ph_portable_cassette_player_1",
+"pos": [
+-4.35,
+3.87,
+-0.66
+],
+"rot": 200,
+"col": "none"
+},
+{
+"name": "ph_cassette_player",
+"pos": [
+-4.52,
+3.87,
+-0.55
+],
+"rot": 165,
+"col": "none"
+},
+{
+"name": "school",
+"pos": [
+-3.55,
+3.66,
+-0.75
+],
+"rot": 100,
+"col": "none"
+},
+{
+"name": "ph_boombox",
+"pos": [
+-5.05,
+3.87,
+-0.62
+],
+"rot": 170,
+"col": "none"
+},
+{
+"name": "kit_rug_second",
+"pos": [
+-4.4,
+3.06,
+-1.75
+],
+"rot": 0,
+"col": "none"
+},
+{
+"name": "kit_photo_frame_3",
+"pos": [
+-1.873,
+4.51,
+-2.35
+],
+"rot": -90,
+"col": "none"
+},
+{
+"name": "kit_bookshelf",
+"pos": [
+-4.55,
+3.06,
+-2.685
+],
+"rot": 0,
+"col": "box"
+},
+{
+"name": "kit_shelves_crowded",
+"pos": [
+-8.45,
+3.48,
+-4.398
+],
+"rot": 0,
+"col": "none"
+},
+{
+"name": "kit_hoop_small",
+"pos": [
+-7.25,
+5.01,
+-4.405
+],
+"rot": 0,
+"col": "none"
+},
+{
+"name": "kit_trunk",
+"pos": [
+-8.45,
+3.06,
+-4.288
+],
+"rot": 0,
+"col": "box"
+},
+{
+"name": "ph_metal_office_desk",
+"pos": [
+-8.45,
+3.06,
+-1.72
+],
+"rot": 180,
+"col": "box",
+"s": 0.85
+},
+{
+"name": "ph_schoolchair_01",
+"pos": [
+-8.3,
+3.06,
+-2.36
+],
+"rot": 10,
+"col": "box"
+},
+{
+"name": "kit_chest_white",
+"pos": [
+-9.818,
+3.06,
+-3.75
+],
+"rot": 90,
+"col": "box"
+},
+{
+"name": "kit_terrarium",
+"pos": [
+-9.83,
+3.89,
+-3.75
+],
+"rot": 90,
+"col": "none"
+},
+{
+"name": "telescope",
+"pos": [
+-9.75,
+3.06,
+-1.55
+],
+"rot": -140,
+"col": "box"
+},
+{
+"name": "ph_american_football",
+"pos": [
+-7.05,
+3.06,
+-4.2
+],
+"rot": 40,
+"col": "box"
+},
+{
+"name": "ph_baseball_bat",
+"pos": [
+-6.75,
+3.06,
+-4.45
+],
+"rot": 0,
+"col": "box"
+},
+{
+"name": "school",
+"pos": [
+-8.62,
+3.73,
+-1.76
+],
+"rot": 184,
+"col": "none"
+},
+{
+"name": "ph_desk_lamp_arm_01",
+"pos": [
+-7.95,
+3.73,
+-1.52
+],
+"rot": 200,
+"col": "none",
+"s": 0.7
+},
+{
+"name": "poster_mountains",
+"pos": [
+-9.75,
+4.61,
+-4.544
+],
+"rot": 0,
+"col": "none"
+},
+{
+"name": "poster_moon",
+"pos": [
+-6.555,
+4.61,
+-4.05
+],
+"rot": -90,
+"col": "none"
+},
+{
+"name": "backpack",
+"pos": [
+-9.62,
+3.06,
+-2.45
+],
+"rot": 60,
+"col": "none"
+},
+{
+"name": "jeans_floor",
+"pos": [
+-8.0,
+3.06,
+-3.15
+],
+"rot": 20,
+"col": "none"
+},
+{
+"name": "ph_ukulele_01",
+"pos": [
+-9.98,
+3.06,
+-4.38
+],
+"rot": 45,
+"col": "box"
+},
+{
+"name": "ph_baseball_01",
+"pos": [
+-7.32,
+3.06,
+-3.72
+],
+"rot": 0,
+"col": "none"
+},
+{
+"name": "paper_basket",
+"pos": [
+-7.18,
+3.06,
+-1.45
+],
+"rot": 0,
+"col": "box"
+},
+{
+"name": "kit_bathtub",
+"pos": [
+-0.88,
+3.06,
+-0.586
+],
+"rot": 180,
+"col": "box"
+},
+{
+"name": "curtain_bath",
+"pos": [
+-0.88,
+3.08,
+-1.02
+],
+"rot": 180,
+"col": "none"
+},
+{
+"name": "vanity",
+"pos": [
+1.451,
+3.06,
+-1.15
+],
+"rot": -90,
+"col": "box"
+},
+{
+"name": "kit_bath_mirror",
+"pos": [
+1.714,
+4.16,
+-1.15
+],
+"rot": -90,
+"col": "none"
+},
+{
+"name": "kit_toilet",
+"pos": [
+-1.367,
+3.06,
+-2.3
+],
+"rot": 90,
+"col": "box"
+},
+{
+"name": "towels_hung",
+"pos": [
+-1.731,
+3.44,
+-1.55
+],
+"rot": 90,
+"col": "none"
+},
+{
+"name": "towel_floor",
+"pos": [
+0.55,
+3.06,
+-1.35
+],
+"rot": 30,
+"col": "none"
+},
+{
+"name": "slippers",
+"pos": [
+0.62,
+3.06,
+-2.05
+],
+"rot": 70,
+"col": "none"
+},
+{
+"name": "ph_fancy_picture_frame_01",
+"pos": [
+1.725,
+4.51,
+-2.3
+],
+"rot": -90,
+"col": "none",
+"s": 0.6
+},
+{
+"name": "kit_bunk_bed",
+"pos": [
+5.88,
+3.06,
+-1.36
+],
+"rot": 180,
+"col": "box"
+},
+{
+"name": "kit_dresser",
+"pos": [
+3.22,
+3.06,
+-0.629
+],
+"rot": 180,
+"col": "box"
+},
+{
+"name": "ph_football_1",
+"pos": [
+2.75,
+3.87,
+-0.6
+],
+"rot": 0,
+"col": "none"
+},
+{
+"name": "kit_toy_truck_green",
+"pos": [
+3.3,
+3.87,
+-0.66
+],
+"rot": 200,
+"col": "none"
+},
+{
+"name": "writing_desk",
+"pos": [
+2.18,
+3.06,
+-1.55
+],
+"rot": 90,
+"col": "box"
+},
+{
+"name": "kit_plan_crayons",
+"pos": [
+2.2,
+3.82,
+-1.5
+],
+"rot": 90,
+"col": "none"
+},
+{
+"name": "kit_lamp_green",
+"pos": [
+2.06,
+3.82,
+-1.98
+],
+"rot": 90,
+"col": "none"
+},
+{
+"name": "ph_painted_wooden_chair_01",
+"pos": [
+2.62,
+3.06,
+-1.5
+],
+"rot": -80,
+"col": "box"
+},
+{
+"name": "kit_trunk",
+"pos": [
+4.45,
+3.06,
+-2.588
+],
+"rot": 0,
+"col": "box"
+},
+{
+"name": "ph_chess_set",
+"pos": [
+4.45,
+3.56,
+-2.58
+],
+"rot": 0,
+"col": "none",
+"s": 0.75
+},
+{
+"name": "ph_dartboard",
+"pos": [
+4.92,
+4.61,
+-2.824
+],
+"rot": 0,
+"col": "none"
+},
+{
+"name": "quilt_bunk",
+"pos": [
+5.88,
+3.58,
+-1.36
+],
+"rot": 180,
+"col": "none"
+},
+{
+"name": "quilt_bunk_green",
+"pos": [
+5.88,
+4.42,
+-1.36
+],
+"rot": 180,
+"col": "none"
+},
+{
+"name": "poster_dinosaur",
+"pos": [
+4.08,
+4.64,
+-2.844
+],
+"rot": 0,
+"col": "none"
+},
+{
+"name": "child_spider",
+"pos": [
+1.863,
+4.58,
+-2.12
+],
+"rot": 90,
+"col": "none"
+},
+{
+"name": "child_snowman",
+"pos": [
+1.863,
+4.61,
+-0.86
+],
+"rot": 90,
+"col": "none"
+},
+{
+"name": "colorpencils",
+"pos": [
+3.35,
+3.06,
+-2.2
+],
+"rot": 30,
+"col": "none"
+},
+{
+"name": "sweater_floor",
+"pos": [
+3.85,
+3.06,
+-1.05
+],
+"rot": 60,
+"col": "none"
+},
+{
+"name": "sneakers",
+"pos": [
+4.98,
+3.06,
+-2.42
+],
+"rot": 130,
+"col": "none"
+},
+{
+"name": "backpack",
+"pos": [
+2.16,
+3.06,
+-2.52
+],
+"rot": 110,
+"col": "none"
+},
+{
+"name": "kit_toy_bricks",
+"pos": [
+4.35,
+3.06,
+-1.35
+],
+"rot": 30,
+"col": "none"
+},
+{
+"name": "kit_toy_cars",
+"pos": [
+4.55,
+3.06,
+-1.75
+],
+"rot": -20,
+"col": "none"
+},
+{
+"name": "kit_rug_second",
+"pos": [
+4.2,
+3.06,
+-1.45
+],
+"rot": 0,
+"col": "none",
+"s": 0.85
+},
+{
+"name": "kit_four_poster",
+"pos": [
+8.95,
+3.06,
+-3.02
+],
+"rot": -90,
+"col": "box"
+},
+{
+"name": "kit_rug_red",
+"pos": [
+7.75,
+3.06,
+-3.05
+],
+"rot": 90,
+"col": "none",
+"s": 0.85
+},
+{
+"name": "quilt_four",
+"pos": [
+8.95,
+3.06,
+-3.02
+],
+"rot": -90,
+"col": "none"
+},
+{
+"name": "suitcase_open",
+"pos": [
+8.52,
+3.77,
+-3.3
+],
+"rot": -66,
+"col": "none"
+},
+{
+"name": "ph_vintage_suitcase_1",
+"pos": [
+7.42,
+3.06,
+-1.72
+],
+"rot": 20,
+"col": "box"
+},
+{
+"name": "slippers",
+"pos": [
+7.55,
+3.06,
+-2.12
+],
+"rot": 250,
+"col": "none"
+},
+{
+"name": "coat_heap",
+"pos": [
+7.01,
+3.52,
+-4.66
+],
+"rot": 40,
+"col": "none"
+},
+{
+"name": "ph_round_spectacles",
+"pos": [
+9.72,
+3.76,
+-1.58
+],
+"rot": -70,
+"col": "none"
+},
+{
+"name": "ph_classicnightstand_01_mahogany",
+"pos": [
+9.86,
+3.06,
+-1.72
+],
+"rot": -90,
+"col": "box"
+},
+{
+"name": "ph_classicnightstand_01_mahogany",
+"pos": [
+9.86,
+3.06,
+-4.34
+],
+"rot": -90,
+"col": "box"
+},
+{
+"name": "kit_lamp_green",
+"pos": [
+9.88,
+3.76,
+-1.72
+],
+"rot": -90,
+"col": "none"
+},
+{
+"name": "kit_lamp_green",
+"pos": [
+9.88,
+3.76,
+-4.4
+],
+"rot": -90,
+"col": "none"
+},
+{
+"name": "kit_telephone_green",
+"pos": [
+9.72,
+3.76,
+-4.16
+],
+"rot": -90,
+"col": "none"
+},
+{
+"name": "kit_wardrobe",
+"pos": [
+8.8,
+3.06,
+-4.88
+],
+"rot": 0,
+"col": "box"
+},
+{
+"name": "kit_sewing_table",
+"pos": [
+6.808,
+3.06,
+-2.2
+],
+"rot": 90,
+"col": "box"
+},
+{
+"name": "kit_dress_form",
+"pos": [
+6.86,
+3.06,
+-1.3
+],
+"rot": 40,
+"col": "box"
+},
+{
+"name": "kit_wrapping_table",
+"pos": [
+8.55,
+3.06,
+-1.487
+],
+"rot": 180,
+"col": "box"
+},
+{
+"name": "kit_present_3",
+"pos": [
+7.55,
+3.06,
+-1.4
+],
+"rot": 20,
+"col": "box"
+},
+{
+"name": "kit_present_5",
+"pos": [
+7.52,
+3.21,
+-1.42
+],
+"rot": 45,
+"col": "none"
+},
+{
+"name": "ph_armchair_01_green",
+"pos": [
+7.02,
+3.06,
+-4.66
+],
+"rot": 40,
+"col": "box",
+"s": 0.84
+},
+{
+"name": "ph_fancy_picture_frame_01",
+"pos": [
+6.565,
+4.51,
+-2.2
+],
+"rot": 90,
+"col": "none"
+},
+{
+"name": "kit_bathtub",
+"pos": [
+8.28,
+3.06,
+-7.472
+],
+"rot": 0,
+"col": "box"
+},
+{
+"name": "curtain_bath",
+"pos": [
+8.28,
+3.08,
+-7.03
+],
+"rot": 0,
+"col": "none"
+},
+{
+"name": "kit_toilet",
+"pos": [
+9.837,
+3.06,
+-7.38
+],
+"rot": -90,
+"col": "box"
+},
+{
+"name": "vanity",
+"pos": [
+9.18,
+3.06,
+-5.606
+],
+"rot": 180,
+"col": "box"
+},
+{
+"name": "kit_bath_mirror",
+"pos": [
+9.18,
+4.16,
+-5.343
+],
+"rot": 180,
+"col": "none"
+},
+{
+"name": "towels_hung",
+"pos": [
+10.201,
+3.44,
+-6.35
+],
+"rot": -90,
+"col": "none"
+},
+{
+"name": "towel_floor",
+"pos": [
+8.35,
+3.06,
+-6.35
+],
+"rot": 110,
+"col": "none"
+},
+{
+"name": "slippers",
+"pos": [
+7.75,
+3.06,
+-5.75
+],
+"rot": 200,
+"col": "none"
+},
+{
+"name": "kit_photo_frame_6",
+"pos": [
+6.565,
+4.51,
+-6.0
+],
+"rot": 90,
+"col": "none"
+},
+{
+"name": "bed_double",
+"pos": [
+5.4,
+3.06,
+-7.42
+],
+"rot": 0,
+"col": "box"
+},
+{
+"name": "ph_painted_wooden_nightstand",
+"pos": [
+4.42,
+3.06,
+-8.28
+],
+"rot": 0,
+"col": "box"
+},
+{
+"name": "kit_lamp_brass",
+"pos": [
+4.42,
+3.68,
+-8.28
+],
+"rot": 0,
+"col": "none"
+},
+{
+"name": "kit_chest_white",
+"pos": [
+6.18,
+3.06,
+-5.45
+],
+"rot": -90,
+"col": "box"
+},
+{
+"name": "music_box",
+"pos": [
+6.17,
+3.89,
+-5.45
+],
+"rot": -90,
+"col": "none",
+"s": 0.8
+},
+{
+"name": "ph_painted_wooden_chair_01",
+"pos": [
+4.25,
+3.06,
+-6.55
+],
+"rot": 60,
+"col": "box"
+},
+{
+"name": "poster_rainbow",
+"pos": [
+6.423,
+4.61,
+-6.65
+],
+"rot": -90,
+"col": "none"
+},
+{
+"name": "poster_mountains",
+"pos": [
+3.906,
+4.68,
+-7.35
+],
+"rot": 90,
+"col": "none"
+},
+{
+"name": "child_house",
+"pos": [
+3.906,
+4.68,
+-6.6
+],
+"rot": 90,
+"col": "none"
+},
+{
+"name": "sweater_floor",
+"pos": [
+5.05,
+3.06,
+-5.75
+],
+"rot": 25,
+"col": "none"
+},
+{
+"name": "colorpencils",
+"pos": [
+4.75,
+3.06,
+-5.05
+],
+"rot": 60,
+"col": "none"
+},
+{
+"name": "coat_heap",
+"pos": [
+5.75,
+3.66,
+-7.0
+],
+"rot": 70,
+"col": "none"
+},
+{
+"name": "slippers",
+"pos": [
+4.32,
+3.06,
+-7.55
+],
+"rot": 100,
+"col": "none"
+},
+{
+"name": "backpack",
+"pos": [
+6.16,
+3.06,
+-6.12
+],
+"rot": -70,
+"col": "none"
+},
+{
+"name": "ph_horse_statue_01",
+"pos": [
+6.22,
+3.89,
+-5.15
+],
+"rot": -60,
+"col": "none"
+},
+{
+"name": "ph_ceramic_vase_03",
+"pos": [
+6.24,
+3.89,
+-5.78
+],
+"rot": 0,
+"col": "none"
+},
+{
+"name": "sneakers",
+"pos": [
+5.55,
+3.06,
+-4.55
+],
+"rot": 200,
+"col": "none"
+},
+{
+"name": "kit_rug_second",
+"pos": [
+5.1,
+3.06,
+-5.6
+],
+"rot": 0,
+"col": "none",
+"s": 0.85
+},
+{
+"name": "ph_hanging_picture_frame_02",
+"pos": [
+5.2,
+4.51,
+-4.223
+],
+"rot": 180,
+"col": "none"
+},
+{
+"name": "bed_double",
+"pos": [
+-4.2,
+3.06,
+-7.45
+],
+"rot": 0,
+"col": "box"
+},
+{
+"name": "ph_classicnightstand_01_mahogany",
+"pos": [
+-3.15,
+3.06,
+-8.32
+],
+"rot": 0,
+"col": "box"
+},
+{
+"name": "kit_lamp_gold_red",
+"pos": [
+-3.15,
+3.76,
+-8.32
+],
+"rot": 0,
+"col": "none"
+},
+{
+"name": "ph_rockingchair_01",
+"pos": [
+-5.9,
+3.06,
+-8.02
+],
+"rot": 40,
+"col": "box"
+},
+{
+"name": "poster_rainbow",
+"pos": [
+-1.863,
+4.68,
+-7.3
+],
+"rot": -90,
+"col": "none"
+},
+{
+"name": "poster_mountains",
+"pos": [
+-1.863,
+4.66,
+-6.55
+],
+"rot": -90,
+"col": "none"
+},
+{
+"name": "child_family",
+"pos": [
+-6.423,
+4.61,
+-6.35
+],
+"rot": 90,
+"col": "none"
+},
+{
+"name": "sweater_green_floor",
+"pos": [
+-3.15,
+3.06,
+-6.35
+],
+"rot": 70,
+"col": "none"
+},
+{
+"name": "coat_heap",
+"pos": [
+-4.55,
+3.66,
+-6.95
+],
+"rot": 15,
+"col": "none"
+},
+{
+"name": "suitcase_open",
+"pos": [
+-2.72,
+3.06,
+-8.02
+],
+"rot": -12,
+"col": "box"
+},
+{
+"name": "slippers",
+"pos": [
+-5.2,
+3.06,
+-7.45
+],
+"rot": 60,
+"col": "none"
+},
+{
+"name": "sneakers",
+"pos": [
+-4.7,
+3.06,
+-5.55
+],
+"rot": 150,
+"col": "none"
+},
+{
+"name": "school",
+"pos": [
+-4.0,
+3.665,
+-7.35
+],
+"rot": 20,
+"col": "none"
+},
+{
+"name": "ph_ukulele_01",
+"pos": [
+-6.22,
+3.06,
+-5.52
+],
+"rot": 40,
+"col": "box"
+},
+{
+"name": "ph_antique_ceramic_vase_01",
+"pos": [
+-2.1,
+3.89,
+-7.42
+],
+"rot": 0,
+"col": "none",
+"s": 0.7
+},
+{
+"name": "ph_painted_wooden_shelves",
+"pos": [
+-6.24,
+3.06,
+-7.35
+],
+"rot": 90,
+"col": "box"
+},
+{
+"name": "kit_chest_white",
+"pos": [
+-2.106,
+3.06,
+-7.15
+],
+"rot": -90,
+"col": "box"
+},
+{
+"name": "ph_standing_picture_frame_02",
+"pos": [
+-2.12,
+3.89,
+-7.0
+],
+"rot": -90,
+"col": "none"
+},
+{
+"name": "kit_rug_red",
+"pos": [
+-4.1,
+3.06,
+-6.1
+],
+"rot": 0,
+"col": "none",
+"s": 0.8
+},
+{
+"name": "kit_photo_frame_5",
+"pos": [
+-4.4,
+4.51,
+-5.266
+],
+"rot": 180,
+"col": "none"
+},
+{
+"name": "kit_sofa_bed_covered",
+"pos": [
+3.45,
+6.11,
+-6.42
+],
+"rot": 0,
+"col": "box"
+},
+{
+"name": "kit_attic_stove",
+"pos": [
+4.02,
+6.11,
+-4.3
+],
+"rot": -90,
+"col": "box"
+},
+{
+"name": "kit_attic_stovepipe",
+"pos": [
+4.17,
+7.03,
+-4.3
+],
+"rot": 0,
+"col": "none",
+"s": 0.75
+},
+{
+"name": "kit_crib",
+"pos": [
+-3.95,
+6.11,
+-2.35
+],
+"rot": 90,
+"col": "box"
+},
+{
+"name": "kit_dresser",
+"pos": [
+0,
+6.11,
+-2.1
+],
+"rot": 180,
+"col": "box"
+},
+{
+"name": "kit_model_boat",
+"pos": [
+-0.3,
+6.92,
+-2.1
+],
+"rot": 185,
+"col": "none"
+},
+{
+"name": "ph_standing_picture_frame_01",
+"pos": [
+0.38,
+6.92,
+-2.08
+],
+"rot": 160,
+"col": "none"
+},
+{
+"name": "kit_rocking_horse",
+"pos": [
+0.55,
+6.11,
+-5.95
+],
+"rot": 35,
+"col": "box"
+},
+{
+"name": "kit_trunk",
+"pos": [
+1.05,
+6.11,
+-6.7
+],
+"rot": 5,
+"col": "box"
+},
+{
+"name": "kit_fan_old",
+"pos": [
+1.05,
+6.61,
+-6.68
+],
+"rot": 10,
+"col": "none"
+},
+{
+"name": "kit_rug_second",
+"pos": [
+1.4,
+6.11,
+-4.35
+],
+"rot": 0,
+"col": "none"
+},
+{
+"name": "ph_vintage_suitcase_1",
+"pos": [
+4.42,
+6.11,
+-3.32
+],
+"rot": -80,
+"col": "box"
+},
+{
+"name": "sheet_armchair",
+"pos": [
+-3.62,
+6.11,
+-5.88
+],
+"rot": 30,
+"col": "box"
+},
+{
+"name": "sheet_table",
+"pos": [
+-2.05,
+6.11,
+-2.45
+],
+"rot": 180,
+"col": "box"
+},
+{
+"name": "sheet_mirror",
+"pos": [
+1.42,
+6.11,
+-2.12
+],
+"rot": 184,
+"col": "box"
+},
+{
+"name": "ph_vintage_wooden_drawer_01",
+"pos": [
+2.95,
+6.11,
+-2.42
+],
+"rot": 180,
+"col": "box"
+},
+{
+"name": "kit_scene_ornament_box",
+"pos": [
+2.55,
+7.2,
+-2.45
+],
+"rot": 170,
+"col": "none"
+},
+{
+"name": "ph_marble_bust_01",
+"pos": [
+3.35,
+7.2,
+-2.3
+],
+"rot": 200,
+"col": "none",
+"s": 0.8
+},
+{
+"name": "kit_scene_light_tangle",
+"pos": [
+-0.62,
+6.11,
+-5.95
+],
+"rot": 40,
+"col": "none"
+},
+{
+"name": "ph_vintage_suitcase_2",
+"pos": [
+1.75,
+6.11,
+-3.02
+],
+"rot": 160,
+"col": "box"
+},
+{
+"name": "kit_trunk",
+"pos": [
+-0.15,
+6.11,
+-3.05
+],
+"rot": 188,
+"col": "box"
+},
+{
+"name": "ph_vintage_oil_lamp",
+"pos": [
+-0.35,
+6.61,
+-3.02
+],
+"rot": 0,
+"col": "none",
+"s": 0.6
+},
+{
+"name": "ph_filmstrip_projector_8mm",
+"pos": [
+0.1,
+6.61,
+-3.05
+],
+"rot": 200,
+"col": "none"
+},
+{
+"name": "ph_wicker_basket_02_1",
+"pos": [
+3.45,
+6.11,
+-3.25
+],
+"rot": 30,
+"col": "box"
+},
+{
+"name": "ph_cardboard_box_01_b",
+"pos": [
+-0.62,
+6.11,
+-6.62
+],
+"rot": 24,
+"col": "box"
+},
+{
+"name": "ph_cardboard_box_01_c",
+"pos": [
+-0.6,
+6.45,
+-6.64
+],
+"rot": 60,
+"col": "none"
+},
+{
+"name": "ph_cardboard_box_01",
+"pos": [
+-4.4,
+6.11,
+-6.55
+],
+"rot": 10,
+"col": "box"
+},
+{
+"name": "ph_cardboard_box_01_b",
+"pos": [
+-4.55,
+6.11,
+-6.08
+],
+"rot": 74,
+"col": "box"
+},
+{
+"name": "ph_cardboard_box_01_c",
+"pos": [
+-4.4,
+6.45,
+-6.52
+],
+"rot": 40,
+"col": "none"
+},
+{
+"name": "ph_cardboard_box_01_b",
+"pos": [
+-3.85,
+6.11,
+-6.78
+],
+"rot": -8,
+"col": "box"
+},
+{
+"name": "ph_cardboard_box_01",
+"pos": [
+4.35,
+6.11,
+-2.45
+],
+"rot": 20,
+"col": "box"
+},
+{
+"name": "ph_cardboard_box_01_c",
+"pos": [
+4.3,
+6.11,
+-2.95
+],
+"rot": 95,
+"col": "box"
+},
+{
+"name": "ph_wooden_crate_01",
+"pos": [
+-3.05,
+6.11,
+-6.75
+],
+"rot": 0,
+"col": "box"
+},
+{
+"name": "kit_floor_lamp",
+"pos": [
+4.15,
+6.11,
+-5.45
+],
+"rot": 0,
+"col": "box"
+},
+{
+"name": "kit_furnace",
+"pos": [
+4.75,
+-2.55,
+-5.05
+],
+"rot": 180,
+"col": "box",
+"s": [
+1.16,
+0.94,
+1.16
+],
+"id": "furnace"
+},
+{
+"name": "kit_pinball",
+"pos": [
+2.556,
+-2.55,
+-3.15
+],
+"rot": 90,
+"col": "box"
+},
+{
+"name": "kit_washer",
+"pos": [
+7.9,
+-2.55,
+-2.736
+],
+"rot": 180,
+"col": "box"
+},
+{
+"name": "kit_dryer",
+"pos": [
+8.62,
+-2.55,
+-2.736
+],
+"rot": 180,
+"col": "box"
+},
+{
+"name": "kit_laundry_tub",
+"pos": [
+7.15,
+-2.55,
+-2.681
+],
+"rot": 180,
+"col": "box"
+},
+{
+"name": "kit_laundry_basket",
+"pos": [
+6.85,
+-2.55,
+-7.55
+],
+"rot": 10,
+"col": "none"
+},
+{
+"name": "kit_computer_station",
+"pos": [
+9.84,
+-2.55,
+-7.2
+],
+"rot": -90,
+"col": "box",
+"id": "pc"
+},
+{
+"name": "ph_schoolchair_01",
+"pos": [
+9.0,
+-2.55,
+-7.35
+],
+"rot": 75,
+"col": "none"
+},
+{
+"name": "workbench",
+"pos": [
+9.75,
+-2.55,
+-9.45
+],
+"rot": -90,
+"col": "box"
+},
+{
+"name": "ph_metal_toolbox",
+"pos": [
+9.8,
+-2.55,
+-10.3
+],
+"rot": -90,
+"col": "box"
+},
+{
+"name": "kit_sawhorse",
+"pos": [
+8.35,
+-2.55,
+-9.55
+],
+"rot": 80,
+"col": "box"
+},
+{
+"name": "kit_sawhorse",
+"pos": [
+7.55,
+-2.55,
+-9.65
+],
+"rot": 95,
+"col": "box"
+},
+{
+"name": "ph_steel_frame_shelves_01",
+"pos": [
+9.95,
+-2.55,
+-5.2
+],
+"rot": -90,
+"col": "box"
+},
+{
+"name": "ph_cardboard_box_01",
+"pos": [
+9.93,
+-2.35,
+-5.35
+],
+"rot": -90,
+"col": "none",
+"s": 0.8
+},
+{
+"name": "ph_plastic_crate_01",
+"pos": [
+9.93,
+-1.8,
+-5.0
+],
+"rot": -90,
+"col": "none",
+"s": 0.8
+},
+{
+"name": "kit_paint_cans",
+"pos": [
+9.93,
+-1.25,
+-5.3
+],
+"rot": -90,
+"col": "none",
+"s": 0.8
+},
+{
+"name": "ph_wooden_bucket_01",
+"pos": [
+9.93,
+-1.25,
+-4.95
+],
+"rot": -90,
+"col": "none",
+"s": 0.8
+},
+{
+"name": "kit_clothes_iron",
+"pos": [
+7.42,
+-2.55,
+-7.25
+],
+"rot": 50,
+"col": "none"
+},
+{
+"name": "kit_laundry_line",
+"pos": [
+6.75,
+-1.47,
+-12.35
+],
+"rot": 78,
+"col": "none"
+},
+{
+"name": "sweater_green_floor",
+"pos": [
+7.05,
+-2.55,
+-8.05
+],
+"rot": 20,
+"col": "none"
+},
+{
+"name": "towel_floor",
+"pos": [
+7.55,
+-2.55,
+-3.35
+],
+"rot": 70,
+"col": "none"
+},
+{
+"name": "ph_wooden_ladder",
+"pos": [
+9.951,
+-2.55,
+-3.55
+],
+"rot": -90,
+"col": "box"
+},
+{
+"name": "kit_dress_form",
+"pos": [
+3.75,
+-2.55,
+-2.85
+],
+"rot": 30,
+"col": "box"
+},
+{
+"name": "kit_flowerpots",
+"pos": [
+9.85,
+-2.55,
+-2.75
+],
+"rot": 40,
+"col": "box"
+},
+{
+"name": "ph_worn_metal_rack",
+"pos": [
+9.901,
+-2.55,
+-13.4
+],
+"rot": -90,
+"col": "box"
+},
+{
+"name": "ph_wine_barrel_01",
+"pos": [
+5.85,
+-2.55,
+-14.75
+],
+"rot": 0,
+"col": "box"
+},
+{
+"name": "ph_drawer_cabinet",
+"pos": [
+5.57,
+-2.55,
+-13.2
+],
+"rot": 90,
+"col": "box"
+},
+{
+"name": "ph_wooden_crate_02",
+"pos": [
+9.75,
+-2.55,
+-12.2
+],
+"rot": 5,
+"col": "box"
+},
+{
+"name": "ph_wooden_crate_01",
+"pos": [
+9.72,
+-2.09,
+-12.2
+],
+"rot": 80,
+"col": "none"
+},
+{
+"name": "ph_metal_trash_can_2",
+"pos": [
+9.7,
+-2.55,
+-14.85
+],
+"rot": 0,
+"col": "box",
+"s": 0.85
+},
+{
+"name": "kit_tar_nail",
+"pos": [
+7.5,
+-2.55,
+-14.3
+],
+"rot": 0,
+"col": "none"
+},
+{
+"name": "kit_car_wagon",
+"pos": [
+-15.95,
+-0.53,
+-20.27
+],
+"rot": 0,
+"col": "box"
+},
+{
+"name": "kit_car_sedan",
+"pos": [
+-12.705,
+-0.53,
+-20.27
+],
+"rot": 0,
+"col": "box"
+},
+{
+"name": "kit_garage_door_tracks",
+"pos": [
+-15.995,
+1.42,
+-18.62
+],
+"rot": 0,
+"col": "none"
+},
+{
+"name": "kit_garage_door_windows",
+"pos": [
+-15.995,
+1.74,
+-19.52
+],
+"rot": 0,
+"col": "none",
+"rx": 90
+},
+{
+"name": "kit_garage_door_section",
+"pos": [
+-15.995,
+1.74,
+-18.99
+],
+"rot": 0,
+"col": "none",
+"rx": 90
+},
+{
+"name": "kit_garage_door_section",
+"pos": [
+-15.995,
+1.74,
+-18.46
+],
+"rot": 0,
+"col": "none",
+"rx": 90
+},
+{
+"name": "kit_garage_door_section",
+"pos": [
+-15.995,
+1.74,
+-17.93
+],
+"rot": 0,
+"col": "none",
+"rx": 90
+},
+{
+"name": "kit_garage_door_tracks",
+"pos": [
+-12.705,
+1.42,
+-18.62
+],
+"rot": 0,
+"col": "none"
+},
+{
+"name": "kit_garage_door_windows",
+"pos": [
+-12.705,
+1.74,
+-19.52
+],
+"rot": 0,
+"col": "none",
+"rx": 90
+},
+{
+"name": "kit_garage_door_section",
+"pos": [
+-12.705,
+1.74,
+-18.99
+],
+"rot": 0,
+"col": "none",
+"rx": 90
+},
+{
+"name": "kit_garage_door_section",
+"pos": [
+-12.705,
+1.74,
+-18.46
+],
+"rot": 0,
+"col": "none",
+"rx": 90
+},
+{
+"name": "kit_garage_door_section",
+"pos": [
+-12.705,
+1.74,
+-17.93
+],
+"rot": 0,
+"col": "none",
+"rx": 90
+},
+{
+"name": "kit_workbench_wall",
+"pos": [
+-13.75,
+-0.53,
+-23.745
+],
+"rot": 0,
+"col": "box"
+},
+{
+"name": "kit_kettle_grill",
+"pos": [
+-12.1,
+-0.53,
+-23.791
+],
+"rot": 0,
+"col": "box"
+},
+{
+"name": "kit_paint_cans",
+"pos": [
+-11.35,
+-0.53,
+-23.917
+],
+"rot": 0,
+"col": "none"
+},
+{
+"name": "kit_garden_tools",
+"pos": [
+-17.729,
+0.02,
+-21.8
+],
+"rot": 90,
+"col": "none"
+},
+{
+"name": "kit_bike_red",
+"pos": [
+-17.44,
+-0.53,
+-18.9
+],
+"rot": 2,
+"col": "box"
+},
+{
+"name": "kit_bike_green",
+"pos": [
+-10.42,
+-1.08,
+-21.6
+],
+"rot": -4,
+"col": "box"
+},
+{
+"name": "kit_sled",
+"pos": [
+-11.2,
+-0.53,
+-22.7
+],
+"rot": 0,
+"col": "none"
+},
+{
+"name": "kit_snow_shovel_red",
+"pos": [
+-11.0,
+-0.53,
+-21.2
+],
+"rot": -90,
+"col": "none"
+},
+{
+"name": "kit_snow_shovel_green",
+"pos": [
+-11.0,
+-0.53,
+-20.6
+],
+"rot": -90,
+"col": "none"
+},
+{
+"name": "kit_coiled_rope",
+"pos": [
+-3.35,
+2.77,
+-30.45
+],
+"rot": 20,
+"col": "none"
+},
+{
+"name": "kit_th_planks",
+"pos": [
+-5.55,
+2.77,
+-32.75
+],
+"rot": 85,
+"col": "none"
+},
+{
+"name": "ph_wooden_crate_01",
+"pos": [
+-3.55,
+2.77,
+-32.7
+],
+"rot": 6,
+"col": "none"
+},
+{
+"name": "kit_th_lantern",
+"pos": [
+-3.55,
+3.23,
+-32.7
+],
+"rot": 20,
+"col": "none"
+},
+{
+"name": "kit_open_book",
+"pos": [
+-4.45,
+2.78,
+-32.55
+],
+"rot": 30,
+"col": "none"
+}
+]
+}
