@@ -143,6 +143,6 @@ The paintings, the children's marker drawings, the rugs, most of the wrapping pa
 
 The house, the other furniture, all sounds, all music and both games are our own. The sounds and the music are computed by scripts. Nothing was recorded.
 
-The borrowed pieces keep their own licenses. The code does not have one yet.
+The code is under the [MIT license](LICENSE): use it for whatever you like. The borrowed pieces keep their own licenses, named in CREDITS.md. Our own pictures, models, sounds and music are not free to reuse: please ask first.
 
 Merry Christmas. Close the door behind you, it's snowing.
