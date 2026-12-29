@@ -2,11 +2,6 @@ MIT License
 
 Copyright (c) 2026 chrisdfennell
 
-This license covers the code only: the .cs, .py, .ps1, .gdshader, .cmd, .csproj
-and scene files in this repository. The pictures, models, sounds and music are
-not covered by it. See CREDITS.md and the end of README.md.
-
-Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
 in the Software without restriction, including without limitation the rights
 to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
